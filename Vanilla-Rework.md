@@ -1,4 +1,4 @@
-### Categories:
+### Categories
 - **agriruins**
 - **ancientruins**
 - **civicruins**
