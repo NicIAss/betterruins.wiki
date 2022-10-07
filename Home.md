@@ -1,0 +1,1 @@
+Structures are split in the following categories.
