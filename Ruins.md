@@ -1,4 +1,4 @@
-## OffsetY = 2
+## Offset of 2
 
 ### ruin-o2-n1
 
@@ -17,3 +17,9 @@
 ### ruin-o2-n12
 
 ### ruin-o2-n13
+
+## Offset of 4
+
+### ruin-o4-n15
+
+### ruin-o4-16
