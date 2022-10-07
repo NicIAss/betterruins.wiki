@@ -1,9 +1,15 @@
-### Categories
-- **agriruins**
-- **ancientruins**
-- **civicruins**
-- **houseruins**
-- **marshalruins**
-- **religiosruins*** 
-- **spanruins**
-- **village**
+## Categories
+
+### **agriruins**
+
+### **civicruins**
+
+### **houseruins**
+
+### **marshalruins**
+
+### **religiosruins**
+
+### **spanruins**
+
+### **village**
