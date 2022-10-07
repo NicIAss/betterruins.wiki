@@ -1,4 +1,4 @@
-## Offset of 2
+## ruins-o2
 
 ### ruin-o2-n1
 
@@ -18,7 +18,7 @@
 
 ### ruin-o2-n13
 
-## Offset of 4
+## ruins-o4
 
 ### ruin-o4-n15
 
