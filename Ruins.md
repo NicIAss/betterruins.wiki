@@ -1,3 +1,5 @@
+## OffsetY = 2
+
 ### ruin-o2-n1
 
 ### ruin-o2-n2
