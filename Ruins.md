@@ -30,5 +30,7 @@
 ## ruins-o4
 
 ### ruin-o4-n15
+![2022-10-08_13-19-56](https://user-images.githubusercontent.com/100879715/194704919-cd4349ea-dc9a-4854-98a0-194ea6870731.png)
 
 ### ruin-o4-16
+![2022-10-08_13-20-27](https://user-images.githubusercontent.com/100879715/194704925-aa5f2583-dc56-4cc6-9085-d0a4201e1d66.png)
