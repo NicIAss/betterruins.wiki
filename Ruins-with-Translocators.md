@@ -10,7 +10,7 @@
 ![2022-10-08_13-24-10](https://user-images.githubusercontent.com/100879715/194705087-211afbf6-b7a2-4953-b129-1786676ce99f.png)
 
 ### ruin-o2-n9-translocator
-![Uploading 2022-10-08_13-24-20.png…]()
+![2022-10-08_13-24-20](https://user-images.githubusercontent.com/100879715/194705110-d9aea0dc-a5ec-4eb2-a859-f4d39769a127.png)
 
 ## trans-o3
 
