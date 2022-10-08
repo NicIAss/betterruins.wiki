@@ -15,7 +15,9 @@
 ## trans-o3
 
 ### ruin-o3-n17-translocator
+![2022-10-08_13-28-51](https://user-images.githubusercontent.com/100879715/194705236-a83b2610-4eb9-4e16-82cc-1b04bef5505d.png)
 
 ## trans-o10
 
 ### ruin-o10-n14-translocator
+![2022-10-08_13-29-09](https://user-images.githubusercontent.com/100879715/194705239-c6d3fa70-c459-481d-8798-aa0fd98ca975.png)
