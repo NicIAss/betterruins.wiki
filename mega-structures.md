@@ -38,6 +38,8 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 > built by Catnoir
 
+***
+
 ### 06 destroyedlargechurch
 
 > built by Bodlacek
