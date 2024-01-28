@@ -1,6 +1,6 @@
 ### 01 wallsegment
 
-![](https://imgur.com/YMdUr0W)
+![](https://i.imgur.com/YMdUr0W.jpeg)
 
 > built by NiclAss
 
