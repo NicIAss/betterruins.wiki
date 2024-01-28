@@ -1,5 +1,7 @@
 ### 01 wallsegment
 
+![](https://imgur.com/YMdUr0W)
+
 > built by NiclAss
 
 This structure is a wall segment and has some rooms in it. You can climb to the top via some ladders to walk on the wall.
