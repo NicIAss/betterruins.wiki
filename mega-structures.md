@@ -1,6 +1,6 @@
 ### 01 wallsegment
 
-<img src="https://i.imgur.com/YMdUr0W.jpeg" width="50%">
+<img src="https://i.imgur.com/YMdUr0W.jpeg" width="75%">
 
 > built by NiclAss
 
@@ -10,7 +10,7 @@ This structure is a wall segment and has some rooms in it. You can climb to the 
 
 ### 02 rockformation
 
-<img src="https://i.imgur.com/SLkV9bj.jpeg" width="50%">
+<img src="https://i.imgur.com/SLkV9bj.jpeg" width="75%">
 
 > built by NiclAss
 
@@ -20,7 +20,7 @@ This structure is a giant rock formation that was hit by a big meteor, it has so
 
 ### 03 nordichouse
 
-<img src="https://i.imgur.com/I7mos5I.jpeg" width="50%">
+<img src="https://i.imgur.com/I7mos5I.jpeg" width="75%">
 
 > built by Boitameu
 
@@ -34,7 +34,7 @@ They both have 2 underground rooms with enemies and loot.
 
 ### 04 visingsborg
 
-<img src="https://i.imgur.com/ghy2Y8S.jpeg" width="50%">
+<img src="https://i.imgur.com/ghy2Y8S.jpeg" width="75%">
 
 > built by Dampus
 
@@ -44,7 +44,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 05 catnoirscastleruin
 
-<img src="https://i.imgur.com/C5ovJga.jpeg" width="50%">
+<img src="https://i.imgur.com/C5ovJga.jpeg" width="75%">
 
 > built by Catnoir
 
@@ -52,7 +52,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 06 destroyedlargechurch
 
-<img src="https://i.imgur.com/97luILw.jpeg" width="50%">
+<img src="https://i.imgur.com/97luILw.jpeg" width="75%">
 
 > built by Bodlacek
 
@@ -60,7 +60,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 07 wolfstonecastle
 
-<img src="https://i.imgur.com/7wkS7EE.jpeg" width="50%">
+<img src="https://i.imgur.com/7wkS7EE.jpeg" width="75%">
 
 > built by Par
 
@@ -70,7 +70,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 08 oasis
 
-<img src="https://i.imgur.com/1ibgZeB.jpeg" width="50%">
+<img src="https://i.imgur.com/1ibgZeB.jpeg" width="75%">
 
 > built by StAdrian
 
@@ -78,7 +78,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 09 forlornhopetower
 
-<img src="https://i.imgur.com/uydNZ7z.png" width="50%">
+<img src="https://i.imgur.com/uydNZ7z.png" width="75%">
 
 > built by NiclAss
 
@@ -86,7 +86,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 10 giantcathedral
 
-<img src="https://i.imgur.com/JHFr2Kq.png" width="50%">
+<img src="https://i.imgur.com/JHFr2Kq.png" width="75%">
 
 > built by Dampus, (Rowly, NiclAss)
 
@@ -96,7 +96,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 11 shoppingcentre
 
-<img src="https://i.imgur.com/n8qEYa4.png" width="50%">
+<img src="https://i.imgur.com/n8qEYa4.png" width="75%">
 
 > built by Virrno
 
@@ -104,6 +104,6 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 12 undergroundlibrary
 
-<img src="https://i.imgur.com/FZTDq2V.png" width="50%">
+<img src="https://i.imgur.com/FZTDq2V.png" width="75%">
 
 > built by Marlim
