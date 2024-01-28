@@ -44,3 +44,42 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 > built by Bodlacek
 
+***
+
+### 07 wolfstonecastle
+
+> built by Par
+
+> ruinified by NiclAss
+
+***
+
+### 08 oasis
+
+> built by StAdrian
+
+***
+
+### 09 forlornhopetower
+
+> built by NiclAss
+
+***
+
+### 10 giantcathedral
+
+> built by Dampus, (Rowly, NiclAss)
+
+> ruinified by NiclAss
+
+***
+
+### 11 shoppingcentre
+
+> built by Virrno
+
+***
+
+### 12 undergroundlibrary
+
+> built by Marlim
