@@ -69,9 +69,24 @@ normalclimate
 <img src="https://i.imgur.com/EqXcGQu.jpeg" width="75%">
 <img src="https://i.imgur.com/bX7SqVA.jpeg" width="75%">
 
+forestclimate
+
+<img src="https://i.imgur.com/4bHKrRC.jpeg" width="75%">
+<img src="https://i.imgur.com/tmz87SC.jpeg" width="75%">
+
+dryclimate
+
+<img src="https://i.imgur.com/4dHkzex.jpeg" width="75%">
+<img src="https://i.imgur.com/fjPicDA.jpeg" width="75%">
+
+desertclimate
+
+<img src="https://i.imgur.com/YF9g7va.jpeg" width="75%">
+<img src="https://i.imgur.com/J3SGBLm.jpeg" width="75%">
+
+
 > built by Par
 
-> ruinified by NiclAss
 
 ***
 
