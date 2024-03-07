@@ -65,6 +65,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 ### 07 wolfstonecastle
 
 normalclimate
+
 <img src="https://i.imgur.com/EqXcGQu.jpeg" width="75%">
 <img src="https://i.imgur.com/bX7SqVA.jpeg" width="75%">
 
