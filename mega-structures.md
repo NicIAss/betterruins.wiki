@@ -1,6 +1,6 @@
 ### 01 wallsegment
 
-<img src="https://i.imgur.com/YMdUr0W.jpeg" width="75%">
+<img src="https://i.imgur.com/pxOXEPh.jpeg" width="75%">
 
 > built by NiclAss
 
@@ -10,7 +10,7 @@ This structure is a wall segment and has some rooms in it. You can climb to the 
 
 ### 02 rockformation
 
-<img src="https://i.imgur.com/SLkV9bj.jpeg" width="75%">
+<img src="https://i.imgur.com/NSFiOBL.jpeg" width="75%">
 
 > built by NiclAss
 
@@ -20,7 +20,8 @@ This structure is a giant rock formation that was hit by a big meteor, it has so
 
 ### 03 nordichouse
 
-<img src="https://i.imgur.com/I7mos5I.jpeg" width="75%">
+<img src="https://i.imgur.com/T6KlVWe.jpeg" width="75%">
+<img src="https://i.imgur.com/NEZZ82K.jpeg" width="75%">
 
 > built by Boitameu
 
@@ -34,7 +35,9 @@ They both have 2 underground rooms with enemies and loot.
 
 ### 04 visingsborg
 
-<img src="https://i.imgur.com/ghy2Y8S.jpeg" width="75%">
+<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="75%">
+<img src="https://i.imgur.com/7qtmTjI.jpeg" width="75%">
+<img src="https://i.imgur.com/RTLYF1T.jpeg" width="75%">
 
 > built by Dampus
 
@@ -44,7 +47,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 05 catnoirscastleruin
 
-<img src="https://i.imgur.com/C5ovJga.jpeg" width="75%">
+<img src="https://i.imgur.com/ssSpbjz.jpeg" width="75%">
 
 > built by Catnoir
 
@@ -52,7 +55,8 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 06 destroyedlargechurch
 
-<img src="https://i.imgur.com/97luILw.jpeg" width="75%">
+<img src="https://i.imgur.com/FluMTJF.jpeg" width="75%">
+<img src="https://i.imgur.com/vaVfm4V.jpeg" width="75%">
 
 > built by Bodlacek
 
@@ -60,7 +64,9 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 07 wolfstonecastle
 
-<img src="https://i.imgur.com/7wkS7EE.jpeg" width="75%">
+normalclimate
+<img src="https://i.imgur.com/EqXcGQu.jpeg" width="75%">
+<img src="https://i.imgur.com/bX7SqVA.jpeg" width="75%">
 
 > built by Par
 
