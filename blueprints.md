@@ -25,3 +25,19 @@
 ## Lampwright's Blueprint (gaslamps)
 
 <img src="https://i.imgur.com/G7RNhoK.png" width="66%">
+
+## Metalworker's Jonaslamp Blueprint (jonaslamps)
+
+<img src="https://i.imgur.com/NorS3ob.png" width="66%">
+
+## Flagmaker's Banner Blueprint (banners)
+
+<img src="https://i.imgur.com/25osEQH.png" width="66%">
+
+## Joiner's Table Blueprint (tables, chairs)
+
+<img src="https://i.imgur.com/Zy7ZKpS.png" width="66%">
+
+## Stonemason's Blueprint (stone)
+
+<img src="https://i.imgur.com/GUcNqzI.png" width="66%">
