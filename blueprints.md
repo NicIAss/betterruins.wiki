@@ -1,5 +1,7 @@
 # Description
 
+These Blueprints are reusable and duplicable, containing the secrets of forgotten recipes crafted by masters of their trade.
+
 # Variants
 
 ## Gatekeeper's Blueprint (doors)
