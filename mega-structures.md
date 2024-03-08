@@ -4,9 +4,12 @@
 
 > built by NiclAss
 
+### Information
+
 This structure is a wall segment and has some rooms in it. You can climb to the top via some ladders to walk on the wall.
 
-Lore:
+### Lore
+
 The lore is about a prosperous fishing town that was destroyed by a mysterious creature that descended upon it one night, leaving only a ruined wall segment still standing. The surviving townspeople were in shock, and the town became a place of legends, with stories of the creature passing down from generation to generation. The ruined wall segment stands as a silent witness to the horror that befell the town, and a warning to those who dare to tempt fate.
 
 ***
@@ -17,9 +20,12 @@ The lore is about a prosperous fishing town that was destroyed by a mysterious c
 
 > built by NiclAss
 
+### Information
+
 This structure is a giant rock formation that was hit by a big meteor, it has some rooms in the rocks that were used by a researcher that found something special in the meteor.
 
-Lore:
+### Lore
+
 The lore is about a researcher's exploration of ancient ruins that were hit by a meteor. The researcher discovers a mysterious stone that generates heat and appears to feed on darkness. The researcher conducts experiments to harness the stone's power but ultimately causes a catastrophic explosion that leads to their demise. The lore serves as a cautionary tale about the dangers of pursuing knowledge without caution. 
 
 ***
@@ -33,6 +39,8 @@ The lore is about a researcher's exploration of ancient ruins that were hit by a
 
 > ruinified by NiclAss
 
+### Information
+
 This is an old Nordic house which is abandoned for a long time.
 Featuring underground rooms with enemies and loot.
 
@@ -45,6 +53,8 @@ Featuring underground rooms with enemies and loot.
 <img src="https://i.imgur.com/RTLYF1T.jpeg" width="100%">
 
 > built by Dampus
+
+### Information
 
 This is a ruin built after the real life ruin called [Visingsborg](https://www.spottinghistory.com/view/1727/visingsborg-castle-ruins/) from Sweden. It has 3 variants with different stages of decay and some with more, some with less loot and enemies.
 
@@ -92,6 +102,9 @@ desertclimate
 
 > built by Par
 
+### Information
+
+### Lore
 
 ***
 
