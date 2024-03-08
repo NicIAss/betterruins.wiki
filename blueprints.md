@@ -41,3 +41,31 @@
 ## Stonemason's Blueprint (stone)
 
 <img src="https://i.imgur.com/GUcNqzI.png" width="66%">
+
+## Lumberwright's Blueprint (wood)
+
+<img src="https://i.imgur.com/ECnNuPm.png" width="66%">
+
+## Relic Stonemason's Blueprint (ancient stone)
+
+<img src="https://i.imgur.com/WTNB9bk.png" width="66%">
+
+## Chandler's Blueprint (candles, lanterns)
+
+<img src="https://i.imgur.com/CZa4c7Z.png" width="66%">
+
+## Paver's Road Blueprint
+
+<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+
+## Paver's Road Blueprint
+
+<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+
+## Paver's Road Blueprint
+
+<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+
+## Paver's Road Blueprint
+
+<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
