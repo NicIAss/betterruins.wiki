@@ -1,4 +1,4 @@
-### 01 wallsegment
+# 01 wallsegment
 
 <img src="https://i.imgur.com/pxOXEPh.jpeg" width="100%">
 
@@ -11,7 +11,7 @@ The lore is about a prosperous fishing town that was destroyed by a mysterious c
 
 ***
 
-### 02 rockformation
+# 02 rockformation
 
 <img src="https://i.imgur.com/NSFiOBL.jpeg" width="100%">
 
@@ -24,7 +24,7 @@ The lore is about a researcher's exploration of ancient ruins that were hit by a
 
 ***
 
-### 03 nordichouse
+# 03 nordichouse
 
 <img src="https://i.imgur.com/T6KlVWe.jpeg" width="100%">
 <img src="https://i.imgur.com/NEZZ82K.jpeg" width="100%">
@@ -38,7 +38,7 @@ Featuring underground rooms with enemies and loot.
 
 ***
 
-### 04 visingsborg
+# 04 visingsborg
 
 <img src="https://i.imgur.com/Yu0lLwL.jpeg" width="100%">
 <img src="https://i.imgur.com/7qtmTjI.jpeg" width="100%">
@@ -50,7 +50,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ***
 
-### 05 catnoirscastleruin
+# 05 catnoirscastleruin
 
 <img src="https://i.imgur.com/ssSpbjz.jpeg" width="100%">
 
@@ -58,7 +58,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ***
 
-### 06 destroyedlargechurch
+# 06 destroyedlargechurch
 
 <img src="https://i.imgur.com/FluMTJF.jpeg" width="100%">
 <img src="https://i.imgur.com/vaVfm4V.jpeg" width="100%">
@@ -67,7 +67,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ***
 
-### 07 wolfstonecastle
+# 07 wolfstonecastle
 
 normalclimate
 
@@ -95,7 +95,7 @@ desertclimate
 
 ***
 
-### 08 oasis
+# 08 oasis
 
 <img src="https://i.imgur.com/zaF4T9i.jpeg" width="100%">
 
@@ -103,7 +103,7 @@ desertclimate
 
 ***
 
-### 09 forlornhopetower
+# 09 forlornhopetower
 
 <img src="https://i.imgur.com/OV6Ypsv.png" width="100%">
 <img src="https://i.imgur.com/GvxPWfg.png" width="100%">
@@ -113,7 +113,7 @@ desertclimate
 
 ***
 
-### 10 giantcathedral
+# 10 giantcathedral
 
 <img src="https://i.imgur.com/N5Xjp6y.png" width="100%">
 <img src="https://i.imgur.com/gfpjEaa.png" width="100%">
@@ -124,7 +124,7 @@ desertclimate
 
 ***
 
-### 11 shoppingcentre
+# 11 shoppingcentre
 
 <img src="https://i.imgur.com/95IlF59.png" width="100%">
 <img src="https://i.imgur.com/xuTMXLm.png" width="100%">
@@ -133,7 +133,7 @@ desertclimate
 
 ***
 
-### 12 undergroundlibrary
+# 12 undergroundlibrary
 
 Overground part
 
