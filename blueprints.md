@@ -54,18 +54,18 @@
 
 <img src="https://i.imgur.com/CZa4c7Z.png" width="66%">
 
-## Paver's Road Blueprint
+## Paver's Road Blueprint (road blocks)
 
 <img src="https://i.imgur.com/XQiVBcU.png" width="66%">
 
-## Paver's Road Blueprint
+## Tinkerer's Part Blueprint (jonasparts)
 
-<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+<img src="https://i.imgur.com/I4FujpR.png" width="66%">
 
-## Paver's Road Blueprint
+## Engineer's Assembly Blueprint (jonasassembly)
 
-<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+<img src="https://i.imgur.com/bhOhLlA.png" width="66%">
 
-## Paver's Road Blueprint
+## Machinist's Mechanism Blueprint (mechanical parts)
 
-<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+<img src="https://i.imgur.com/FOPwAs6.png" width="66%">
