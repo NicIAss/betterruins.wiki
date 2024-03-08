@@ -1,6 +1,6 @@
 ### 01 wallsegment
 
-<img src="https://i.imgur.com/pxOXEPh.jpeg" width="75%">
+<img src="https://i.imgur.com/pxOXEPh.jpeg" width="100%">
 
 > built by NiclAss
 
@@ -13,7 +13,7 @@ The lore is about a prosperous fishing town that was destroyed by a mysterious c
 
 ### 02 rockformation
 
-<img src="https://i.imgur.com/NSFiOBL.jpeg" width="75%">
+<img src="https://i.imgur.com/NSFiOBL.jpeg" width="100%">
 
 > built by NiclAss
 
@@ -26,8 +26,8 @@ The lore is about a researcher's exploration of ancient ruins that were hit by a
 
 ### 03 nordichouse
 
-<img src="https://i.imgur.com/T6KlVWe.jpeg" width="75%">
-<img src="https://i.imgur.com/NEZZ82K.jpeg" width="75%">
+<img src="https://i.imgur.com/T6KlVWe.jpeg" width="100%">
+<img src="https://i.imgur.com/NEZZ82K.jpeg" width="100%">
 
 > built by Boitameu
 
@@ -40,9 +40,9 @@ Featuring underground rooms with enemies and loot.
 
 ### 04 visingsborg
 
-<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="75%">
-<img src="https://i.imgur.com/7qtmTjI.jpeg" width="75%">
-<img src="https://i.imgur.com/RTLYF1T.jpeg" width="75%">
+<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="100%">
+<img src="https://i.imgur.com/7qtmTjI.jpeg" width="100%">
+<img src="https://i.imgur.com/RTLYF1T.jpeg" width="100%">
 
 > built by Dampus
 
@@ -52,7 +52,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 05 catnoirscastleruin
 
-<img src="https://i.imgur.com/ssSpbjz.jpeg" width="75%">
+<img src="https://i.imgur.com/ssSpbjz.jpeg" width="100%">
 
 > built by Catnoir
 
@@ -60,8 +60,8 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ### 06 destroyedlargechurch
 
-<img src="https://i.imgur.com/FluMTJF.jpeg" width="75%">
-<img src="https://i.imgur.com/vaVfm4V.jpeg" width="75%">
+<img src="https://i.imgur.com/FluMTJF.jpeg" width="100%">
+<img src="https://i.imgur.com/vaVfm4V.jpeg" width="100%">
 
 > built by Bodlacek
 
@@ -71,23 +71,23 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 normalclimate
 
-<img src="https://i.imgur.com/EqXcGQu.jpeg" width="75%">
-<img src="https://i.imgur.com/bX7SqVA.jpeg" width="75%">
+<img src="https://i.imgur.com/EqXcGQu.jpeg" width="100%">
+<img src="https://i.imgur.com/bX7SqVA.jpeg" width="100%">
 
 forestclimate
 
-<img src="https://i.imgur.com/4bHKrRC.jpeg" width="75%">
-<img src="https://i.imgur.com/tmz87SC.jpeg" width="75%">
+<img src="https://i.imgur.com/4bHKrRC.jpeg" width="100%">
+<img src="https://i.imgur.com/tmz87SC.jpeg" width="100%">
 
 dryclimate
 
-<img src="https://i.imgur.com/4dHkzex.jpeg" width="75%">
-<img src="https://i.imgur.com/fjPicDA.jpeg" width="75%">
+<img src="https://i.imgur.com/4dHkzex.jpeg" width="100%">
+<img src="https://i.imgur.com/fjPicDA.jpeg" width="100%">
 
 desertclimate
 
-<img src="https://i.imgur.com/YF9g7va.jpeg" width="75%">
-<img src="https://i.imgur.com/J3SGBLm.jpeg" width="75%">
+<img src="https://i.imgur.com/YF9g7va.jpeg" width="100%">
+<img src="https://i.imgur.com/J3SGBLm.jpeg" width="100%">
 
 
 > built by Par
@@ -97,7 +97,7 @@ desertclimate
 
 ### 08 oasis
 
-<img src="https://i.imgur.com/1ibgZeB.jpeg" width="75%">
+<img src="https://i.imgur.com/zaF4T9i.jpeg" width="100%">
 
 > built by StAdrian
 
@@ -105,7 +105,9 @@ desertclimate
 
 ### 09 forlornhopetower
 
-<img src="https://i.imgur.com/uydNZ7z.png" width="75%">
+<img src="https://i.imgur.com/OV6Ypsv.png" width="100%">
+<img src="https://i.imgur.com/GvxPWfg.png" width="100%">
+<img src="https://i.imgur.com/PUI1uNG.png" width="100%">
 
 > built by NiclAss
 
@@ -113,7 +115,8 @@ desertclimate
 
 ### 10 giantcathedral
 
-<img src="https://i.imgur.com/JHFr2Kq.png" width="75%">
+<img src="https://i.imgur.com/N5Xjp6y.png" width="100%">
+<img src="https://i.imgur.com/gfpjEaa.png" width="100%">
 
 > built by Dampus, (Rowly, NiclAss)
 
@@ -123,7 +126,8 @@ desertclimate
 
 ### 11 shoppingcentre
 
-<img src="https://i.imgur.com/n8qEYa4.png" width="75%">
+<img src="https://i.imgur.com/95IlF59.png" width="100%">
+<img src="https://i.imgur.com/xuTMXLm.png" width="100%">
 
 > built by Virrno
 
@@ -131,6 +135,12 @@ desertclimate
 
 ### 12 undergroundlibrary
 
-<img src="https://i.imgur.com/FZTDq2V.png" width="75%">
+Overground part
+
+<img src="https://i.imgur.com/xmqmye4.png" width="100%">
+
+Underground part
+
+<img src="https://i.imgur.com/nGiCMMG.png" width="100%">
 
 > built by Marlim
