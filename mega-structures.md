@@ -92,9 +92,8 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 ## Video
 
-<a href="https://www.youtube.com/watch?v=SgNG1hm-SgU" target="_blank">
- <img src="http://img.youtube.com/vi/SgNG1hm-SgU/maxresdefault.jpg" alt="Watch the video" width="50%" height=auto border="0" />
-</a>
+[![](https://markdown-videos-api.jorgenkh.no/youtube/SgNG1hm-SgU)](https://youtu.be/SgNG1hm-SgU)
+
 
 ## Images
 
