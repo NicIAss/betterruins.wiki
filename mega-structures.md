@@ -79,6 +79,11 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 # 07 wolfstonecastle
 
+
+<a href="https://www.youtube.com/watch?v=SgNG1hm-SgU" target="_blank">
+ <img src="http://img.youtube.com/vi/SgNG1hm-SgU/maxresdefault.jpg" alt="Watch the video" width="100%" height=auto border="10" />
+</a>
+
 normalclimate
 
 <img src="https://i.imgur.com/EqXcGQu.jpeg" width="100%">
