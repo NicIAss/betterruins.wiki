@@ -93,7 +93,7 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 ## Video
 
 <a href="https://www.youtube.com/watch?v=SgNG1hm-SgU" target="_blank">
- <img src="http://img.youtube.com/vi/SgNG1hm-SgU/maxresdefault.jpg" alt="Watch the video" width="100%" height=auto border="10" />
+ <img src="http://img.youtube.com/vi/SgNG1hm-SgU/maxresdefault.jpg" alt="Watch the video" width="50%" height=auto border="0" />
 </a>
 
 ## Images
@@ -124,7 +124,7 @@ desertclimate
 
 # 08 oasis
 
-<img src="https://i.imgur.com/zaF4T9i.jpeg" width="100%">
+<img src="https://i.imgur.com/zaF4T9i.jpeg" width="50%">
 
 > built by StAdrian
 
