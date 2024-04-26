@@ -1,2 +1,7 @@
-* [mega structures](https://github.com/AreYSerious/betterruins/wiki/Mega-Structures)
-* [blueprints](https://github.com/AreYSerious/betterruins/wiki/blueprints)
+
+
+| <img src="https://i.imgur.com/xlQdJcS.png" width="350">  | **[blueprints](https://github.com/AreYSerious/betterruins/wiki/blueprints)** |
+| ------------- |:-------------:|
+| <img src="https://i.imgur.com/siA3t4q.png" width="350">  | **[graves](https://github.com/AreYSerious/betterruins/wiki/graves)** |
+| <img src="https://github.com/AreYSerious/betterruins/assets/100879715/1a684188-f718-4f56-8028-924814787d6c" width="350">  | **[mega structures](https://github.com/AreYSerious/betterruins/wiki/Mega-Structures)** |
+
