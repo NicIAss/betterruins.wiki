@@ -8,6 +8,7 @@
 
 # Large surface ruins
 
+
 <img src="https://github.com/AreYSerious/betterruins/assets/100879715/0346eb05-b61f-409d-a77b-93e69dab2864" width="50%">
 
 <img src="https://github.com/AreYSerious/betterruins/assets/100879715/4987d93f-73ad-4cde-8cf4-340a7f548097" width="50%">
@@ -22,15 +23,15 @@
 
 <img src="https://github.com/AreYSerious/betterruins/assets/100879715/a6be56df-47a7-49ed-9aaa-46434609384b" width="50%">
 
+<img src="https://github.com/AreYSerious/betterruins/assets/100879715/41f0a98d-50ec-415d-b934-1b092ddeeb8d" width="50%">
+
+<img src="https://github.com/AreYSerious/betterruins/assets/100879715/7154fd85-a915-4fa7-9d2d-af01c92e9f52" width="50%">
+
+<img src="https://github.com/AreYSerious/betterruins/assets/100879715/10760e0e-0a86-4319-9204-468291722c63" width="50%">
+
+<img src="https://github.com/AreYSerious/betterruins/assets/100879715/d48b5f8c-873f-4694-8762-d47aabdfc742" width="50%">
 
 
-![2024-04-26_22-34-36](https://github.com/AreYSerious/betterruins/assets/100879715/41f0a98d-50ec-415d-b934-1b092ddeeb8d)
-
-![2024-04-26_22-34-58](https://github.com/AreYSerious/betterruins/assets/100879715/7154fd85-a915-4fa7-9d2d-af01c92e9f52)
-
-![2024-04-26_22-35-19](https://github.com/AreYSerious/betterruins/assets/100879715/10760e0e-0a86-4319-9204-468291722c63)
-
-![2024-04-26_22-35-58](https://github.com/AreYSerious/betterruins/assets/100879715/d48b5f8c-873f-4694-8762-d47aabdfc742)
 
 ![2024-04-26_22-36-48](https://github.com/AreYSerious/betterruins/assets/100879715/fa483760-59b8-4b2b-a0c6-4f72857b8db4)
 
