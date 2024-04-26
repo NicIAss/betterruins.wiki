@@ -7,5 +7,5 @@
 | <a href="https://github.com/AreYSerious/betterruins/wiki/ruins" target="_blank"><img src="https://i.imgur.com/onbWPej.jpeg" width="350"></a>  | **[ruins](https://github.com/AreYSerious/betterruins/wiki/ruins)** |
 | <a href="https://github.com/AreYSerious/betterruins/wiki/translocators" target="_blank"><img src="https://i.imgur.com/IIYA5fk.jpeg" width="350"></a>  | **[translocators](https://github.com/AreYSerious/betterruins/wiki/translocators)** |
 | <a href="https://github.com/AreYSerious/betterruins/wiki/underground" target="_blank"><img src="https://i.imgur.com/Jfv5fXb.jpeg" width="350"></a>  | **[underground](https://github.com/AreYSerious/betterruins/wiki/underground)** |
-| <a href="https://github.com/AreYSerious/betterruins/wiki/villages" target="_blank"><img src="https://i.imgur.com/azy1tlL.jpeg" width="350"></a>  | **[underground](https://github.com/AreYSerious/betterruins/wiki/villages)** |
+| <a href="https://github.com/AreYSerious/betterruins/wiki/villages" target="_blank"><img src="https://i.imgur.com/azy1tlL.jpeg" width="350"></a>  | **[villages](https://github.com/AreYSerious/betterruins/wiki/villages)** |
 
