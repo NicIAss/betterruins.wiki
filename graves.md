@@ -1,7 +1,7 @@
 ## Informations
 
 There are 50 different graves with mostly different loot in the mod.
-They all have a 
+They all have a gravestone in the surface and a chest hidden below.
 
 ## Images
 
