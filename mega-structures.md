@@ -169,3 +169,11 @@ desertclimate
 <img src="https://i.imgur.com/xmqmye4.png" width="50%"><img src="https://i.imgur.com/nGiCMMG.png" width="50%">
 
 > built by Marlim
+
+# 12 industrialmine
+
+## Images
+
+<img src="https://i.imgur.com/YLoTh2F.jpeg" width="50%"><img src="https://i.imgur.com/5DIBwtS.jpeg" width="50%">
+
+> built by StAdrian
