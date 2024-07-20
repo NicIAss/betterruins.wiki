@@ -44,7 +44,12 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 
 ## Images
 
-<img src="https://i.imgur.com/T6KlVWe.jpeg" width="50%"><img src="https://i.imgur.com/NEZZ82K.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/T6KlVWe.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/NEZZ82K.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by Boitameu
 
@@ -62,7 +67,13 @@ An old, abandoned Nordic house with underground rooms containing enemies and loo
 
 ## Images
 
-<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="50%"><img src="https://i.imgur.com/7qtmTjI.jpeg" width="50%"><img src="https://i.imgur.com/RTLYF1T.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/Yu0lLwL.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/7qtmTjI.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/RTLYF1T.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by Dampus
 
@@ -90,7 +101,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/FluMTJF.jpeg" width="50%"><img src="https://i.imgur.com/vaVfm4V.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/FluMTJF.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/vaVfm4V.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by Bodlacek
 
@@ -108,19 +124,39 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 **Normal Climate**
 
-<img src="https://i.imgur.com/EqXcGQu.jpeg" width="50%"><img src="https://i.imgur.com/bX7SqVA.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/EqXcGQu.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/bX7SqVA.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 **Forest Climate**
 
-<img src="https://i.imgur.com/4bHKrRC.jpeg" width="50%"><img src="https://i.imgur.com/tmz87SC.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/4bHKrRC.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/tmz87SC.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 **Dry Climate**
 
-<img src="https://i.imgur.com/4dHkzex.jpeg" width="50%"><img src="https://i.imgur.com/fjPicDA.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/4dHkzex.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/fjPicDA.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 **Desert Climate**
 
-<img src="https://i.imgur.com/YF9g7va.jpeg" width="50%"><img src="https://i.imgur.com/J3SGBLm.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/YF9g7va.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/J3SGBLm.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by Par
 
@@ -148,7 +184,13 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/OV6Ypsv.png" width="50%"><img src="https://i.imgur.com/GvxPWfg.png" width="50%"><img src="https://i.imgur.com/PUI1uNG.png" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/OV6Ypsv.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/GvxPWfg.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/PUI1uNG.png" width="100%"></td>
+  </tr>
+</table>
 
 > built by NiclAss
 
@@ -160,7 +202,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/N5Xjp6y.png" width="50%"><img src="https://i.imgur.com/gfpjEaa.png" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/N5Xjp6y.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/gfpjEaa.png" width="100%"></td>
+  </tr>
+</table>
 
 > built by Dampus, (Rowly, NiclAss)
 
@@ -174,7 +221,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/95IlF59.png" width="50%"><img src="https://i.imgur.com/xuTMXLm.png" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/95IlF59.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/xuTMXLm.png" width="100%"></td>
+  </tr>
+</table>
 
 > built by Virrno
 
@@ -186,7 +238,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/xmqmye4.png" width="50%"><img src="https://i.imgur.com/nGiCMMG.png" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/xmqmye4.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/nGiCMMG.png" width="100%"></td>
+  </tr>
+</table>
 
 > built by Marlim
 
@@ -202,7 +259,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ## Images
 
-<img src="https://i.imgur.com/YLoTh2F.jpeg" width="50%"><img src="https://i.imgur.com/5DIBwtS.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/YLoTh2F.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/5DIBwtS.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by StAdrian
 
