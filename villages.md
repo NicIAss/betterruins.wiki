@@ -4,15 +4,15 @@
 
 ## Information
 
-[Add relevant information about VSVillage here]
+[Add relevant information about Old Vanilla Village here]
 
 ## Spawning
 
-[Add spawning information about VSVillage here]
+[Add spawning information about Old Vanilla Village here]
 
 ## Images
 
-[Add images of VSVillage here]
+[Add images of Old Vanilla Village here]
 
 ---
 
