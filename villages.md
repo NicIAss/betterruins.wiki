@@ -102,6 +102,19 @@
 
 ## Images
 
-[Add images of Colored Village here]
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/k0LWogc.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/xRlsLNL.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/TReQk48.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/KHv0Cfa.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/xc36IDl.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/zICy84j.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 ---
