@@ -8,6 +8,12 @@ They have a minimal distance of 850 blocks between each other.
 
 ## Images
 
-<img src="https://i.imgur.com/J6EFGQE.png" width="50%"><img src="https://i.imgur.com/q3Sre82.png" width="50%"><img src="https://i.imgur.com/JiMq2OE.png" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/J6EFGQE.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/q3Sre82.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/JiMq2OE.png" width="100%"></td>
+  </tr>
+</table>
 
 ---
