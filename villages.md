@@ -30,7 +30,16 @@
 
 ## Images
 
-[Add images of VSVillage here]
+<table>
+  <tr>
+    <td><img src="https://imgur.com/lVGD4p0.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/cytNks5.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://imgur.com/wgMeoLB.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/7VktbTs.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
@@ -101,7 +110,12 @@
 
 ## Images
 
-[Add images of Prison Village here]
+<table>
+  <tr>
+    <td><img src="https://imgur.com/wV6nx4A.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/y7XcswG.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
