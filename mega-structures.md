@@ -1,4 +1,6 @@
-# 01 wallsegment
+# 01 Wall Segment
+
+---
 
 ## Images
 
@@ -8,15 +10,17 @@
 
 ## Information
 
-This structure is a wall segment and has some rooms in it. You can climb to the top via some ladders to walk on the wall.
+This structure is a wall segment with rooms inside. You can climb to the top via ladders to walk on the wall.
 
 ## Lore
 
-The lore is about a prosperous fishing town that was destroyed by a mysterious creature that descended upon it one night, leaving only a ruined wall segment still standing. The surviving townspeople were in shock, and the town became a place of legends, with stories of the creature passing down from generation to generation. The ruined wall segment stands as a silent witness to the horror that befell the town, and a warning to those who dare to tempt fate.
+A prosperous fishing town was destroyed by a mysterious creature one night, leaving only a ruined wall segment. The surviving townspeople were left in shock, and the town became legendary, with stories of the creature passing down through generations. The ruined wall segment stands as a silent witness to the horror that befell the town and serves as a warning to those who dare to tempt fate.
 
-***
+---
 
-# 02 rockformation
+# 02 Rock Formation
+
+---
 
 ## Images
 
@@ -26,19 +30,21 @@ The lore is about a prosperous fishing town that was destroyed by a mysterious c
 
 ## Information
 
-This structure is a giant rock formation that was hit by a big meteor, it has some rooms in the rocks that were used by a researcher that found something special in the meteor.
+This is a giant rock formation struck by a meteor. It has rooms inside the rocks, which were used by a researcher who discovered something special in the meteor.
 
 ## Lore
 
-The lore is about a researcher's exploration of ancient ruins that were hit by a meteor. The researcher discovers a mysterious stone that generates heat and appears to feed on darkness. The researcher conducts experiments to harness the stone's power but ultimately causes a catastrophic explosion that leads to their demise. The lore serves as a cautionary tale about the dangers of pursuing knowledge without caution. 
+A researcher explored ancient ruins hit by a meteor and discovered a mysterious stone that generates heat and feeds on darkness. The researcher conducted experiments to harness the stone's power, ultimately causing a catastrophic explosion that led to their demise. The lore serves as a cautionary tale about the dangers of pursuing knowledge without caution.
 
-***
+---
 
-# 03 nordichouse
+# 03 Nordic House
+
+---
 
 ## Images
 
-<img src="https://i.imgur.com/T6KlVWe.jpeg" width="50%"></img><img src="https://i.imgur.com/NEZZ82K.jpeg" width="50%"></img> 
+<img src="https://i.imgur.com/T6KlVWe.jpeg" width="50%"><img src="https://i.imgur.com/NEZZ82K.jpeg" width="50%">
 
 > built by Boitameu
 
@@ -46,29 +52,29 @@ The lore is about a researcher's exploration of ancient ruins that were hit by a
 
 ## Information
 
-This is an old Nordic house which is abandoned for a long time.
-Featuring underground rooms with enemies and loot.
+An old, abandoned Nordic house with underground rooms containing enemies and loot.
 
-***
+---
 
+# 04 Visingsborg
 
-
-# 04 visingsborg
+---
 
 ## Images
 
-<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="50%"></img><img src="https://i.imgur.com/7qtmTjI.jpeg" width="50%"></img> 
-<img src="https://i.imgur.com/RTLYF1T.jpeg" width="50%">
+<img src="https://i.imgur.com/Yu0lLwL.jpeg" width="50%"><img src="https://i.imgur.com/7qtmTjI.jpeg" width="50%"><img src="https://i.imgur.com/RTLYF1T.jpeg" width="50%">
 
 > built by Dampus
 
 ## Information
 
-This is a ruin built after the real life ruin called [Visingsborg](https://www.spottinghistory.com/view/1727/visingsborg-castle-ruins/) from Sweden. It has 3 variants with different stages of decay and some with more, some with less loot and enemies.
+This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.com/view/1727/visingsborg-castle-ruins/) castle ruins in Sweden. It has three variants with different stages of decay, each containing varying amounts of loot and enemies.
 
-***
+---
 
-# 05 catnoirscastleruin
+# 05 Catnoir's Castle Ruin
+
+---
 
 ## Images
 
@@ -76,42 +82,45 @@ This is a ruin built after the real life ruin called [Visingsborg](https://www.s
 
 > built by Catnoir
 
-***
+---
 
-# 06 destroyedlargechurch
+# 06 Destroyed Large Church
+
+---
 
 ## Images
 
-<img src="https://i.imgur.com/FluMTJF.jpeg" width="50%"></img><img src="https://i.imgur.com/vaVfm4V.jpeg" width="50%"></img> 
+<img src="https://i.imgur.com/FluMTJF.jpeg" width="50%"><img src="https://i.imgur.com/vaVfm4V.jpeg" width="50%">
 
 > built by Bodlacek
 
-***
+---
 
-# 07 wolfstonecastle
+# 07 Wolfstone Castle
+
+---
 
 ## Video
 
-[![](https://markdown-videos-api.jorgenkh.no/youtube/SgNG1hm-SgU)](https://youtu.be/SgNG1hm-SgU)
-
+[![Wolfstone Castle](https://markdown-videos-api.jorgenkh.no/youtube/SgNG1hm-SgU)](https://youtu.be/SgNG1hm-SgU)
 
 ## Images
 
-normalclimate
+**Normal Climate**
 
-<img src="https://i.imgur.com/EqXcGQu.jpeg" width="50%"></img><img src="https://i.imgur.com/bX7SqVA.jpeg" width="50%"></img>
+<img src="https://i.imgur.com/EqXcGQu.jpeg" width="50%"><img src="https://i.imgur.com/bX7SqVA.jpeg" width="50%">
 
-forestclimate
+**Forest Climate**
 
-<img src="https://i.imgur.com/4bHKrRC.jpeg" width="50%"></img><img src="https://i.imgur.com/tmz87SC.jpeg" width="50%"></img>
+<img src="https://i.imgur.com/4bHKrRC.jpeg" width="50%"><img src="https://i.imgur.com/tmz87SC.jpeg" width="50%">
 
-dryclimate
+**Dry Climate**
 
-<img src="https://i.imgur.com/4dHkzex.jpeg" width="50%"></img><img src="https://i.imgur.com/fjPicDA.jpeg" width="50%"></img>
+<img src="https://i.imgur.com/4dHkzex.jpeg" width="50%"><img src="https://i.imgur.com/fjPicDA.jpeg" width="50%">
 
-desertclimate
+**Desert Climate**
 
-<img src="https://i.imgur.com/YF9g7va.jpeg" width="50%"></img><img src="https://i.imgur.com/J3SGBLm.jpeg" width="50%"></img>
+<img src="https://i.imgur.com/YF9g7va.jpeg" width="50%"><img src="https://i.imgur.com/J3SGBLm.jpeg" width="50%">
 
 > built by Par
 
@@ -119,40 +128,49 @@ desertclimate
 
 ## Lore
 
-***
+---
 
-# 08 oasis
+# 08 Oasis
+
+---
+
+## Images
 
 <img src="https://i.imgur.com/zaF4T9i.jpeg" width="50%">
 
 > built by StAdrian
 
-***
+---
 
-# 09 forlornhopetower
+# 09 Forlorn Hope Tower
+
+---
 
 ## Images
 
-<img src="https://i.imgur.com/OV6Ypsv.png" width="50%"></img><img src="https://i.imgur.com/GvxPWfg.png" width="50%"></img> 
-<img src="https://i.imgur.com/PUI1uNG.png" width="50%">
+<img src="https://i.imgur.com/OV6Ypsv.png" width="50%"><img src="https://i.imgur.com/GvxPWfg.png" width="50%"><img src="https://i.imgur.com/PUI1uNG.png" width="50%">
 
 > built by NiclAss
 
-***
+---
 
-# 10 giantcathedral
+# 10 Giant Cathedral
+
+---
 
 ## Images
 
-<img src="https://i.imgur.com/N5Xjp6y.png" width="50%"></img><img src="https://i.imgur.com/gfpjEaa.png" width="50%"></img> 
+<img src="https://i.imgur.com/N5Xjp6y.png" width="50%"><img src="https://i.imgur.com/gfpjEaa.png" width="50%">
 
 > built by Dampus, (Rowly, NiclAss)
 
 > ruinified by NiclAss
 
-***
+---
 
-# 11 shoppingcentre
+# 11 Shopping Centre
+
+---
 
 ## Images
 
@@ -160,9 +178,11 @@ desertclimate
 
 > built by Virrno
 
-***
+---
 
-# 12 undergroundlibrary
+# 12 Underground Library
+
+---
 
 ## Images
 
@@ -170,10 +190,20 @@ desertclimate
 
 > built by Marlim
 
-# 13 industrialmine
+---
+
+# 13 Industrial Mine
+
+---
+
+## Video
+
+[![Industrial Mine](https://markdown-videos-api.jorgenkh.no/youtube/mna00uxBp8k)](https://youtu.be/mna00uxBp8k)
 
 ## Images
 
 <img src="https://i.imgur.com/YLoTh2F.jpeg" width="50%"><img src="https://i.imgur.com/5DIBwtS.jpeg" width="50%">
 
 > built by StAdrian
+
+---
