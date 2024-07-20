@@ -48,7 +48,24 @@
 
 ## Images
 
-[Add images of Forest Village here]
+<table>
+  <tr>
+    <td><img src="https://imgur.com/1TkWbX0.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/LNIYVyR.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://imgur.com/l1V8W9o.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/ZrYywhc.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://imgur.com/o2DIjKJ.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/Nu1F3MU.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://imgur.com/uhRAMB2.jpeg" width="100%"></td>
+    <td><img src="https://imgur.com/W6HoB1C.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
