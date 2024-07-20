@@ -112,7 +112,7 @@
     <td><img src="https://i.imgur.com/KHv0Cfa.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://i.imgur.com/xc36IDl.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/rrdHzUU.png" width="100%"></td>
     <td><img src="https://i.imgur.com/xc36IDl.jpeg" width="100%"></td>
   </tr>
   <tr>
