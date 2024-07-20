@@ -4,15 +4,29 @@
 
 ## Information
 
-[Add any relevant information here]
+[Add relevant information about vanilla reworks here]
 
 ## Spawning
 
-[Add spawning information here]
+[Add spawning information about vanilla reworks here]
 
 ## Images
 
+[Add images of vanilla reworks here]
+
+---
+
 # Large Surface Ruins
+
+## Information
+
+[Add relevant information about large surface ruins here]
+
+## Spawning
+
+[Add spawning information about large surface ruins here]
+
+## Images
 
 <table>
   <tr>
@@ -65,12 +79,32 @@
 
 # Medium Surface Ruins
 
-[Add information and images for Medium Surface Ruins here]
+## Information
+
+[Add relevant information about medium surface ruins here]
+
+## Spawning
+
+[Add spawning information about medium surface ruins here]
+
+## Images
+
+[Add images of medium surface ruins here]
 
 ---
 
 # Desert Specific Ruins
 
-[Add information and images for Desert Specific Ruins here]
+## Information
+
+[Add relevant information about desert specific ruins here]
+
+## Spawning
+
+[Add spawning information about desert specific ruins here]
+
+## Images
+
+[Add images of desert specific ruins here]
 
 ---
