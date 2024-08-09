@@ -37,48 +37,48 @@ Overall, 104 Different ruins are in this category. Will not display images for a
 
 <table>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/0346eb05-b61f-409d-a77b-93e69dab2864" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/4987d93f-73ad-4cde-8cf4-340a7f548097" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/105f229f-092c-4059-ad2a-2a0ff902432d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3a294157-00e7-4c6f-974d-ef52ee2fc908" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/6fbf83b3-4e1d-4ec3-b838-4de6ee659203" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/300eb2a5-68af-4314-bbc3-b8b87f8a5950" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/ed044975-95d7-41d9-9632-4b845545924d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/48009310-58b2-4a3a-af17-8e24c4b5f7d7" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/59e2baed-6d7f-4677-a8e7-945f0b77b171" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/83cd1e61-09d5-41da-bc72-5a4ddcd6bd49" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c4e63d49-3255-4cd9-8d37-d77ed3bf93c8" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/db160568-1a36-4474-9424-4f90f2b3e146" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/a6be56df-47a7-49ed-9aaa-46434609384b" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/41f0a98d-50ec-415d-b934-1b092ddeeb8d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/bde3e8b0-ba50-4b87-aaad-c6a125b9c27e" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/a37be9a6-4fce-476e-a151-6c5a6020a6b8" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/7154fd85-a915-4fa7-9d2d-af01c92e9f52" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/10760e0e-0a86-4319-9204-468291722c63" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/e811622a-2190-4724-9d7a-017a1c3209a7" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/0deedcd7-5413-4f89-8726-5d57a2b968d0" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/d48b5f8c-873f-4694-8762-d47aabdfc742" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/fa483760-59b8-4b2b-a0c6-4f72857b8db4" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/39088ba3-c05e-4478-8d6a-3b28ae91760d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/0839f8b2-af2f-4fa5-a7f6-888e582bc8d8" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/e9b98020-beff-41c9-8978-7378a433e5f0" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/6f0444ee-d991-4516-97e7-20e4af839885" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/0d743c5b-9e81-4ce1-aade-52f89082c9f6" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/a0630ca6-40d6-4d1d-ba86-5d856b884255" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/0118553a-386e-47fd-aa72-a1443418c7c0" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/25aded3e-12fe-4c3e-b1ad-535f57951b2d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3ab72b4c-b0ce-489b-b9dd-173ad5daba52" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/146fbd12-5b66-48d9-80eb-cfb493d6d48d" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/f6211a87-2faf-4929-8c5e-fa5ac7ecb21d" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/8c646542-f9db-4b2f-80b1-8ff340b3e8ad" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/4e49ad55-8422-4bdc-b6ac-fa21928dfc0c" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c39bf708-7655-4c06-b19b-e4cebe356b09" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/d13268bb-ddb1-4e00-b794-f1f6b1e55931" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/e5ffb2ea-009d-423d-94ee-e852517c31be" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/8667e523-a6d6-41e5-8acf-ec9bb8dc9ff2" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/81edc6de-c14f-4d75-bdc5-7d7986404e3d" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/c8a84e75-947a-49c8-bfc0-2b5343514687" width="100%"></td>
-    <td><img src="https://github.com/AreYSerious/betterruins/assets/100879715/f7e519f3-eb79-4d61-babb-d08d1a1842be" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/ff02bcb3-c49e-4cfa-b810-eac7c5ff6ccd" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/de770a47-3cfa-4c9c-b0f4-dace69228946" width="100%"></td>
   </tr>
 </table>
 
