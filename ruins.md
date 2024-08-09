@@ -19,7 +19,6 @@ Overall, 104 Different ruins are in this category. Will not display images for a
   </tr>
 </table>
 
-
 ---
 
 ## Large Surface Ruins
@@ -99,7 +98,75 @@ Overall, 104 Different ruins are in this category. Will not display images for a
 
 **Images**
 
-[Add images of medium surface ruins here]
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/7c90bf6e-5cf1-4d51-9118-caea1c374a68" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/2e04ea40-0aa9-4213-b8a7-8dc097ab4099" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/a2e45c39-b166-4ec4-bfd5-4fadee9d09fa" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3e7f86e3-dd97-4cf5-8980-0455b7a848a7" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/de5291b8-0cd6-4919-808e-cbcc5a43db20" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/de069f58-6748-47e8-9fa5-981b9b21c683" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/ba3d4a34-ca85-43a5-a45c-a4e0eba1cd98" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/25c9e264-0596-4e72-8c74-c7721ffa205c" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/2f5dde79-9444-4f88-a774-3a57c4944986" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/9685d3fc-f992-4f53-b08a-8031412820f3" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/18ce6a4a-d14e-4586-9f69-54ea54f567f2" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/0af947b2-700a-4a54-88c8-c24ee5e4773f" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/13f0abf8-8b06-456e-8546-f91ebd4eb7fe" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/8da0d9f6-e0b5-480d-ad3d-66fa9fa3287c" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/77ef1c8e-53c1-485f-8f50-04426f5dea87" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/612971e0-7688-4d94-8467-7008f7a9d9ac" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/50b6eb77-d1c2-462e-8dc0-71794b3090b3" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/a2773dcb-8cb4-4a09-9a0c-f8337001496d" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/eb9bbd3a-53bc-4128-98a1-c283f49ab914" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/4cc453d9-aac4-49d7-8378-e355ba015f60" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/c6590275-5f58-4a50-8073-5b81d7d5fdeb" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/9b562f55-c8d1-4af4-8e88-442a74c3b33a" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/05497cbc-4007-4ba9-a5ef-dfe866215d98" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/8de282e5-b821-4475-a1e6-693b5db46c47" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/299566a3-b212-41ec-b16e-4626597dbebf" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/ee876b56-674b-4d28-9312-b27584843ea3" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/cd372661-c44e-4708-a4d4-f00df7b10c5d" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/efe6929d-b4b2-4b67-8b4f-90cb938398dc" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/30d1d20e-d7df-454e-8680-d4645d2c6f65" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/d61d0a73-ca80-43c2-a9c6-7b28e8b0b1b6" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/88cd25ed-5284-4248-90b7-7cc23a5acb58" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c75fe9b4-104a-4dbb-be89-6d7fb2279f35" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/81bacf71-17b5-495e-83dd-f55ee2e1cef7" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
