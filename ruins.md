@@ -14,8 +14,8 @@ Overall, 104 Different ruins are in this category. Will not display images for a
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/305dad01-665e-46c2-a7d4-1ed977559b5a" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/22e325a0-7a26-49b9-b891-94ceb84f686f" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c1f2f08b-ea82-4a97-9263-11396a8ed003" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/030b592a-f2a5-44eb-836e-838cda8ea56d" width="100%"></td>
   </tr>
 </table>
 
