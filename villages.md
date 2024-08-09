@@ -1,17 +1,17 @@
-# Old Vanilla Village Rework
+## Old Vanilla Village Rework
 
 ---
 
-## Information
+**Information**
 
 The Old Vanilla Village Rework includes a variety of structures from the classic vanilla style, reimagined and expanded with additional buildings. This village type is designed to provide a familiar yet enhanced experience, maintaining the charm of the original designs while introducing new elements.
 
-## Spawning
+**Spawning Information:**
 
 - **Structures**: Between 4 and 10 structures, loosely grouped.
 - **Variations**: 29 schematics
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -25,20 +25,20 @@ The Old Vanilla Village Rework includes a variety of structures from the classic
 
 ---
 
-# VSVillage
+## VSVillage
 
 ---
 
-## Information
+**Information**
 
 The VSVillage is characterized by its ruined and dilapidated structures, giving the impression of an abandoned or decayed settlement. This village type features a diverse array of buildings, from small houses to larger main buildings, wells, and wall segments.
 
-## Spawning
+**Spawning Information:**
 
 - **Structures**: Between 5 and 13 structures, loosely grouped.
 - **Variations**: Multiple schematics including houses, wells, main buildings, wall segments, and roads
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -53,20 +53,20 @@ The VSVillage is characterized by its ruined and dilapidated structures, giving 
 
 ---
 
-# Forest Village
+## Forest Village
 
 ---
 
-## Information
+**Information**
 
 The Forest Village is designed with a rustic, woodland theme, incorporating elements like wooden buildings and a windmill. This village blends into its natural surroundings, creating a tranquil and somewhat weathered appearance.
 
-## Spawning
+**Spawning Information:**
 
 - **Structures**: Between 4 and 12 structures, loosely grouped.
 - **Variations**: 25 schematics
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -89,20 +89,20 @@ The Forest Village is designed with a rustic, woodland theme, incorporating elem
 
 ---
 
-# Desert Village
+## Desert Village
 
 ---
 
-## Information
+**Information**
 
 The Desert Village is tailored for arid environments, featuring structures built to withstand the harsh conditions of a desert. These villages are sparse and compact.
 
-## Spawning
+**Spawning Information:**
 
 - **Structures**: Between 4 and 6 structures, loosely grouped.
 - **Variations**: 7 schematics
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -117,20 +117,20 @@ The Desert Village is tailored for arid environments, featuring structures built
 
 ---
 
-# Prison Village
+## Prison Village
 
 ---
 
-## Information
+**Information**
 
 The Prison Village is composed of various prison buildings, ranging from large facilities to smaller, more ruined structures.
 
-## Spawning
+**Spawning Information:**
 
 - **Structures**: Between 4 and 6 structures, loosely grouped.
 - **Variations**: 9 schematics
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -141,15 +141,15 @@ The Prison Village is composed of various prison buildings, ranging from large f
 
 ---
 
-# Colored Village
+## Colored Village
 
 ---
 
-## Information
+**Information**
 
 The Colored Village includes several variations such as the Red Village, Blue Village, Fire Village, and Brown Village. Each type features distinct color schemes and building designs, creating unique visual themes for each village.
 
-## Spawning
+**Spawning Information:**
 
 ### Red Village
 - **Structures**: Between 6 and 10 structures, loosely grouped.
@@ -167,7 +167,7 @@ The Colored Village includes several variations such as the Red Village, Blue Vi
 - **Structures**: Between 6 and 10 structures, loosely grouped.
 - **Variations**: 8 schematic groups
 
-## Images
+**Images**
 
 <table>
   <tr>
