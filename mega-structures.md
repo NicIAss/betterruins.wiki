@@ -1,54 +1,62 @@
-# 01 Wall Segment
+## 01 Wall Segment
 
 ---
 
-## Images
+**Images**
 
-<img src="https://i.imgur.com/pxOXEPh.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/pxOXEPh.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by NiclAss
 
-## Information
+**Information**
 
 This structure is a wall segment with rooms inside. You can climb to the top via ladders to walk on the wall.
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
-## Lore
+**Lore**
 
 A prosperous fishing town was destroyed by a mysterious creature one night, leaving only a ruined wall segment. The surviving townspeople were left in shock, and the town became legendary, with stories of the creature passing down through generations. The ruined wall segment stands as a silent witness to the horror that befell the town and serves as a warning to those who dare to tempt fate.
 
 ---
 
-# 02 Rock Formation
+## 02 Rock Formation
 
 ---
 
-## Images
+**Images**
 
-<img src="https://i.imgur.com/NSFiOBL.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/NSFiOBL.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by NiclAss
 
-## Information
+**Information**
 
 This is a giant rock formation struck by a meteor. It has rooms inside the rocks, which were used by a researcher who discovered something special in the meteor.
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
-## Lore
+**Lore**
 
 A researcher explored ancient ruins hit by a meteor and discovered a mysterious stone that generates heat and feeds on darkness. The researcher conducted experiments to harness the stone's power, ultimately causing a catastrophic explosion that led to their demise. The lore serves as a cautionary tale about the dangers of pursuing knowledge without caution.
 
 ---
 
-# 03 Nordic House
+## 03 Nordic House
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -61,7 +69,7 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 
 > ruinified by NiclAss
 
-## Information
+**Information**
 
 An old, abandoned Nordic house with underground rooms containing enemies and loot.
 
@@ -70,11 +78,11 @@ An old, abandoned Nordic house with underground rooms containing enemies and loo
 
 ---
 
-# 04 Visingsborg
+## 04 Visingsborg
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -86,7 +94,7 @@ An old, abandoned Nordic house with underground rooms containing enemies and loo
 
 > built by Dampus
 
-## Information
+**Information**
 
 This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.com/view/1727/visingsborg-castle-ruins/) castle ruins in Sweden. It has three variants with different stages of decay, each containing varying amounts of loot and enemies.
 
@@ -95,28 +103,32 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-# 05 Catnoir's Castle Ruin
+## 05 Catnoir's Castle Ruin
 
 ---
 
-## Images
+**Images**
 
-<img src="https://i.imgur.com/ssSpbjz.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/ssSpbjz.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by Catnoir
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
 
-# 06 Destroyed Large Church
+## 06 Destroyed Large Church
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -127,22 +139,22 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by Bodlacek
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
 
-# 07 Wolfstone Castle
+## 07 Wolfstone Castle
 
 ---
 
-## Video
+**Video**
 
 [![Wolfstone Castle](https://markdown-videos-api.jorgenkh.no/youtube/SgNG1hm-SgU)](https://youtu.be/SgNG1hm-SgU)
 
-## Images
+**Images**
 
 **Normal Climate**
 
@@ -182,7 +194,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by Par
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
@@ -191,21 +203,25 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 - Dry Climate: Temperature 5°C to 45°C, Rainfall 0.1 to 0.3, Forest Density 0 to 0.49
 - Desert Climate: Temperature 20°C to 45°C, Rainfall 0 to 0.2, Forest Density 0 to 0.2
 
-## Lore
+**Lore**
 
 ---
 
-# 08 Oasis
+## 08 Oasis
 
 ---
 
-## Images
+**Images**
 
-<img src="https://i.imgur.com/zaF4T9i.jpeg" width="50%">
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/zaF4T9i.jpeg" width="100%"></td>
+  </tr>
+</table>
 
 > built by StAdrian
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
@@ -213,11 +229,11 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-# 09 Forlorn Hope Tower
+## 09 Forlorn Hope Tower
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -229,7 +245,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by NiclAss
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
@@ -237,11 +253,11 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-# 10 Giant Cathedral
+## 10 Giant Cathedral
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -254,7 +270,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > ruinified by NiclAss
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
@@ -262,11 +278,11 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-# 11 Shopping Centre
+## 11 Shopping Centre
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -277,18 +293,18 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by Virrno
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
 
-# 12 Underground Library
+## 12 Underground Library
 
 ---
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -299,22 +315,22 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by Marlim
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
 
-# 13 Industrial Mine
+## 13 Industrial Mine
 
 ---
 
-## Video
+**Video**
 
 [![Industrial Mine](https://markdown-videos-api.jorgenkh.no/youtube/mna00uxBp8k)](https://youtu.be/mna00uxBp8k)
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -325,7 +341,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by StAdrian
 
-## Information
+**Information**
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
