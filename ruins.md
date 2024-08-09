@@ -4,7 +4,7 @@
 
 **Information**
 
-[Add relevant information about vanilla reworks here]
+Overall, 104 Different ruins are in this category. Will not display images for all.
 
 **Spawning Information:**
 
