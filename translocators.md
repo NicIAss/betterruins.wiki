@@ -1,12 +1,16 @@
-## Information
+## Translocators
+
+---
+
+**Information**
 
 There are 36 different translocators in the mod.
 
-## Spawning
+**Spawning Information:**
 
 They have a minimal distance of 1600 blocks between each other.
 
-## Images
+**Images**
 
 <table>
   <tr>
@@ -53,6 +57,5 @@ They have a minimal distance of 1600 blocks between each other.
     <td><img src="https://github.com/user-attachments/assets/a905d701-2334-4e03-8f3b-58411e0520c9" width="100%"></td>
   </tr>
 </table>
-
 
 ---
