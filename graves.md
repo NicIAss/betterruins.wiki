@@ -1,12 +1,15 @@
-## Information
+# Graves
+
+---
+
+**Information**
 
 There are 50 different graves with mostly different loot in the mod. They all have a gravestone on the surface and a chest hidden below.
 
-## Spawning
+**Spawning Information:**
+- Minimum Distance Between Structures: 850 blocks
 
-They have a minimal distance of 850 blocks between each other.
-
-## Images
+**Images**
 
 <table>
   <tr>
