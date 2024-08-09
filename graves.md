@@ -15,4 +15,6 @@ There are 50 different graves with mostly different loot in the mod. They all ha
   </tr>
 </table>
 
+> built by SamGrey & NiclAss
+
 ---
