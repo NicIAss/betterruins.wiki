@@ -1,7 +1,3 @@
-## Translocators
-
----
-
 **Information**
 
 There are 36 different translocators in the mod.
