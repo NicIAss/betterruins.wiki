@@ -184,6 +184,23 @@ Overall, 104 Different ruins are in this category. Will not display images for a
 
 **Images**
 
-[Add images of desert specific ruins here]
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/1553f89c-e5a2-4b73-ae3f-9ea60062017a" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/fcabf09b-ef0a-4027-947f-f46ad41ca579" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/7b4032d4-5f31-4e49-a6c9-05f13131e0fc" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/5ced77d4-d52d-4700-b1e3-bda1569abb3a" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/0a1a8de7-fc80-46e1-bdef-c5133172f732" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3987936c-06e4-4884-b7d8-1ffa06153e03" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/dc3ca149-f0d7-474c-945f-61794ca8d7a9" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/f4dc90f0-b3d4-498b-9a25-ca15480c9fd1" width="100%"></td>
+  </tr>
+</table>
 
 ---
