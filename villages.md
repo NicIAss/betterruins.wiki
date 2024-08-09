@@ -23,6 +23,8 @@ The Old Vanilla Village Rework includes a variety of structures from the classic
   </tr>
 </table>
 
+> built by Niclas
+
 ---
 
 ## VSVillage
@@ -50,6 +52,8 @@ The VSVillage is characterized by its ruined and dilapidated structures, giving 
     <td><img src="https://imgur.com/7VktbTs.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by Niclas
 
 ---
 
@@ -87,6 +91,8 @@ The Forest Village is designed with a rustic, woodland theme, incorporating elem
   </tr>
 </table>
 
+> built by Virrno, Par, Bellcross, Niclas
+
 ---
 
 ## Desert Village
@@ -115,6 +121,8 @@ The Desert Village is tailored for arid environments, featuring structures built
   </tr>
 </table>
 
+> built by Par
+
 ---
 
 ## Prison Village
@@ -138,6 +146,8 @@ The Prison Village is composed of various prison buildings, ranging from large f
     <td><img src="https://imgur.com/y7XcswG.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by Virrno
 
 ---
 
@@ -186,5 +196,7 @@ The Colored Village includes several variations such as the Red Village, Blue Vi
     <td><img src="https://i.imgur.com/zICy84j.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by SamGrey (Help from StAdrian, Niclas
 
 ---
