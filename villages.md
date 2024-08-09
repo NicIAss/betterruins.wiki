@@ -13,7 +13,15 @@ The Old Vanilla Village Rework includes a variety of structures from the classic
 
 ## Images
 
-[Add images of Old Vanilla Village here]
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/62863bd5-094a-4ea6-bbe2-798af45b8362" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/6e6ccb2c-9de4-4a86-97d6-683029220b51" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/03ab7ca4-e431-4b23-9920-77514996f151" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
@@ -96,7 +104,16 @@ The Desert Village is tailored for arid environments, featuring structures built
 
 ## Images
 
-[Add images of Desert Village here]
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/cbd3d96e-6709-4cb6-8057-e07cd7886147" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/e1ebc3b9-ccdd-402a-9451-1005ff9e6a9e" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/5607d7af-af7d-4ecd-9ebe-97622b78d7ac" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/afc503c7-6e78-46ff-8c9a-943d1b593105" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
