@@ -347,3 +347,26 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
+
+## 14 Mansion
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/I3AIlgJ.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/NrmSD66.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by FreianOfVoid
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+
+---
+
