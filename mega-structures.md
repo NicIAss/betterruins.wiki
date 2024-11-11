@@ -370,3 +370,25 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+## 15 Auldburg
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/9lnuLbp.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/HuVN2lD.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by Dampus and Tiggetagg
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+
+---
+
