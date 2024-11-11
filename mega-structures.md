@@ -392,3 +392,25 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+## 15 Normancastle
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/i1xrnpF.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/SED6uFw.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by Par
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+
+---
+
