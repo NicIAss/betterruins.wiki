@@ -91,7 +91,7 @@ An ancient university emerging from very flat lands, once a hub of knowledge and
 
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/5DIBwtS.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/YLoTh2F.jpeg" width="100%"></td>
   </tr>
 </table>
 
