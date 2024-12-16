@@ -17,7 +17,8 @@ These are story-related structures that appear in the world under specific condi
 </table>
 
 **Information**  
-A towering ruin set in cold glacier regions, symbolizing a key historical point in the narrative. Internally positioned at Y-Offset 61, it looms over the landscape, offering challenges and secrets within.
+Can be found by talking to a Luxuries trader and giving him 10 rusty gears in his dialogue for a map to this structure.
+You can find a new map in the top room of the tower in a aged treasure chest on a table.
 
 **Spawning Information:**  
 - Placement: SurfaceRuin  
@@ -42,7 +43,7 @@ A towering ruin set in cold glacier regions, symbolizing a key historical point 
 </table>
 
 **Information**  
-A mysterious underground dungeon hidden beneath the cold glaciers, accessible only after discovering the Large Forlorn Hope Tower. Positioned at Y-Offset 21, it presents an even greater challenge and rare loot.
+Can be located by a map found in the top room of the forlornhopetower in a aged treasure chest on a table.
 
 **Spawning Information:**  
 - Placement: SurfaceRuin  
@@ -72,7 +73,7 @@ A mysterious underground dungeon hidden beneath the cold glaciers, accessible on
 </table>
 
 **Information**  
-An ancient university emerging from very flat lands, once a hub of knowledge and research. Y-Offset 88. It offers insight into the past and potentially valuable items for the curious explorer.
+Can be found by talking to a Luxuries trader and giving him a Large Intact Globe found in other ruins all around the map.
 
 **Spawning Information:**  
 - Placement: SurfaceRuin  
@@ -96,7 +97,7 @@ An ancient university emerging from very flat lands, once a hub of knowledge and
 </table>
 
 **Information**  
-A remnant of industrial activity, this coal mine appears on very flat terrain. With a Y-Offset of 29, it provides a source of resources and hints at past prosperity.
+Is spawning close to spawn so can be found randomly or you can find a map to it in any ruin randomly.
 
 **Spawning Information:**  
 - Placement: SurfaceRuin  
@@ -120,7 +121,8 @@ A remnant of industrial activity, this coal mine appears on very flat terrain. W
 </table>
 
 **Information**  
-A small-scale mine tucked into very flat lands, set at Y-Offset 15. Ideal for early exploration and modest resource gathering.
+Can be found randomly or you can find a map to it in any ruin randomly.
+Can also be bought as a map from treasure hunter trader shop inventory. Not guaranteed to be in their trade, so check his inv regularly.
 
 **Spawning Information:**  
 - Placement: SurfaceRuin  
