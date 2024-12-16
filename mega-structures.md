@@ -286,8 +286,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/95IlF59.png" width="100%"></td>
-    <td><img src="https://i.imgur.com/xuTMXLm.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/B48tyPY.jpeg" width="100%"></td>
   </tr>
 </table>
 
