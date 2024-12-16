@@ -127,7 +127,8 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
 **Spawning Information:**  
 - Placement: SurfaceRuin  
 - Depends on Structure: `spawn`  
-- Spawn Distances: X: 5000 to 6000, Z: 2000 to 3000  
+- Spawn Distances Mine1: X: 5000 to 6000, Z: 2000 to 3000
+- Spawn Distances Mine2: X: 2000 to 3000, Z: 5000 to 6000  
 - Requires Landform: "veryflat", radius 400  
 - Minimal vegetation and adjusted terrain features.
 
