@@ -1,0 +1,1 @@
+[BetterRuinsLore](https://vintagestorylore.carrd.co/#moddedlore)
