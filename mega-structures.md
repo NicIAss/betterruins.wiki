@@ -427,6 +427,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 </table>
 
 > built by Dampus
+
 **Information**
 
 **Spawning Information:**
