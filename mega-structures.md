@@ -435,7 +435,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-## 16 Jumblerock Castle
+## 17 Jumblerock Castle
 
 ---
 
