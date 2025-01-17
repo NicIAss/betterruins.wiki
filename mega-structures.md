@@ -434,3 +434,25 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 - Minimum Distance Between Structures: 6500 blocks
 
 ---
+
+## 16 Jumblerock Castle
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/ruATRWJ.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/s3aTxS9.png" width="100%"></td>
+  </tr>
+</table>
+
+> built by Dampus
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 6500 blocks
+
+---
