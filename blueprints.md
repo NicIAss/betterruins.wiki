@@ -14,7 +14,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/5787emq.png" width="66%">
+<img src="https://i.imgur.com/6FIi3Xv.png" width="66%">
 
 ---
 
@@ -24,7 +24,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/LD53zNy.png" width="66%">
+<img src="https://i.imgur.com/gQ58DDe.png" width="66%">
 
 ---
 
@@ -34,7 +34,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/KCpyhWb.png" width="66%">
+<img src="https://i.imgur.com/K6eM4Fe.png" width="66%">
 
 ---
 
@@ -44,7 +44,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/4DSKT9G.png" width="66%">
+<img src="https://i.imgur.com/QNfbUCZ.png" width="66%">
 
 ---
 
@@ -54,7 +54,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/KXbr5vB.png" width="66%">
+<img src="https://i.imgur.com/pISfh4a.png" width="66%">
 
 ---
 
@@ -64,7 +64,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/G7RNhoK.png" width="66%">
+<img src="https://i.imgur.com/ndQWW89.png" width="66%">
 
 ---
 
@@ -74,7 +74,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/NorS3ob.png" width="66%">
+<img src="https://i.imgur.com/KdMmrIt.png" width="66%">
 
 ---
 
@@ -84,7 +84,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/25osEQH.png" width="66%">
+<img src="https://i.imgur.com/6OcirC8.png" width="66%">
 
 ---
 
@@ -94,7 +94,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/Zy7ZKpS.png" width="66%">
+<img src="https://i.imgur.com/i03HvVC.png" width="66%">
 
 ---
 
@@ -104,7 +104,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/GUcNqzI.png" width="66%">
+<img src="https://i.imgur.com/TurU47B.png" width="66%">
 
 ---
 
@@ -114,7 +114,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/ECnNuPm.png" width="66%">
+<img src="https://i.imgur.com/tPXFK4W.png" width="66%">
 
 ---
 
@@ -124,7 +124,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/WTNB9bk.png" width="66%">
+<img src="https://i.imgur.com/IZWzT94.png" width="66%">
 
 ---
 
@@ -134,7 +134,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/CZa4c7Z.png" width="66%">
+<img src="https://i.imgur.com/A40NJ90.png" width="66%">
 
 ---
 
@@ -144,7 +144,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/XQiVBcU.png" width="66%">
+<img src="https://i.imgur.com/aeTwAf2.png" width="66%">
 
 ---
 
@@ -154,7 +154,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/I4FujpR.png" width="66%">
+<img src="https://i.imgur.com/PprRsRx.png" width="66%">
 
 ---
 
@@ -164,7 +164,7 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/bhOhLlA.png" width="66%">
+<img src="https://i.imgur.com/fuooqCh.png" width="66%">
 
 ---
 
@@ -174,6 +174,56 @@ These Blueprints are reusable and duplicable, containing the secrets of forgotte
 
 **Image**
 
-<img src="https://i.imgur.com/FOPwAs6.png" width="66%">
+<img src="https://i.imgur.com/iPT5ABC.png" width="66%">
+
+---
+
+### Roofing Master's Blueprint (roofing blocks and beams)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/v7eYhX3.png" width="66%">
+
+---
+
+### Temporal Transfigurator Blueprint (Texture Flipper)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/7RyKf11.png" width="66%">
+
+---
+
+### Palisade Builder's Blueprint (Palisade)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/EX6MMzn.png" width="66%">
+
+---
+
+### Farmer's Blueprint (Terra preta)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/nEdgMed.png" width="66%">
+
+---
+
+### Shipwright's Blueprint (ropes & boat parts)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/OYZS3wX.png" width="66%">
 
 ---
