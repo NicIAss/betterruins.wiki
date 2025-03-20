@@ -1,26 +1,3 @@
-## Old Vanilla Reworks
-
----
-
-**Information**
-
-Overall, 104 Different ruins are in this category. Will not display images for all.
-
-**Spawning Information:**
-
-[Add spawning information about vanilla reworks here]
-
-**Images**
-
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/c1f2f08b-ea82-4a97-9263-11396a8ed003" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/030b592a-f2a5-44eb-836e-838cda8ea56d" width="100%"></td>
-  </tr>
-</table>
-
----
-
 ## Large Surface Ruins
 
 ---
