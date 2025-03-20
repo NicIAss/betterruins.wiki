@@ -1,6 +1,6 @@
 **Description**
 
-These Blueprints are reusable and duplicable, containing the secrets of forgotten recipes crafted by masters of their trade.
+These Blueprints are duplicable and reusable (if enabled with config default is false), containing the secrets of forgotten recipes crafted by masters of their trade.
 
 ---
 
