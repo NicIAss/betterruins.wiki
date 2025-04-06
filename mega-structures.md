@@ -391,7 +391,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-## 15 Normancastle
+## 16 Normancastle
 
 ---
 
@@ -413,7 +413,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-## 16 Aqueduct
+## 17 Aqueduct
 
 ---
 
@@ -435,7 +435,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-## 17 Jumblerock Castle
+## 18 Jumblerock Castle
 
 ---
 
