@@ -17,7 +17,7 @@
 This structure is a wall segment with rooms inside. You can climb to the top via ladders to walk on the wall.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 **Lore**
 
@@ -44,7 +44,7 @@ A prosperous fishing town was destroyed by a mysterious creature one night, leav
 This is a giant rock formation struck by a meteor. It has rooms inside the rocks, which were used by a researcher who discovered something special in the meteor.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 **Lore**
 
@@ -74,7 +74,7 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 An old, abandoned Nordic house with underground rooms containing enemies and loot.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -99,7 +99,7 @@ An old, abandoned Nordic house with underground rooms containing enemies and loo
 This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.com/view/1727/visingsborg-castle-ruins/) castle ruins in Sweden. It has three variants with different stages of decay, each containing varying amounts of loot and enemies.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -120,7 +120,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -142,7 +142,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -197,7 +197,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 - Normal Climate: Temperature -40°C to 32°C, Rainfall 0.2 to 0.49, Forest Density 0.5 to 0.79
 - Forest Climate: Temperature -40°C to 32°C, Rainfall 0.5 to 1, Forest Density 0.8 to 1
 - Dry Climate: Temperature 5°C to 45°C, Rainfall 0.1 to 0.3, Forest Density 0 to 0.49
@@ -224,7 +224,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 - Temperature 25°C to 39°C
 
 ---
@@ -248,7 +248,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 - Temperature -30°C to -4°C
 
 ---
@@ -273,7 +273,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 - Temperature -30°C to -7°C
 
 ---
@@ -295,7 +295,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -317,7 +317,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -339,7 +339,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -361,7 +361,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -383,7 +383,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
@@ -405,6 +405,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 6500 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 ---
