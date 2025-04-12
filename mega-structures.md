@@ -408,3 +408,26 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 - Minimum Distance Between Structures: 5000 blocks
 
 ---
+
+## 19 Settlement of the Keykeepers
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/Y3Da5kC.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/Cexo8YI.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by Sirayne
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+
+---
+
