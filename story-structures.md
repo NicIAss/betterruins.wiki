@@ -133,3 +133,53 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
 - Minimal vegetation and adjusted terrain features.
 
 ---
+
+## 06 Crossroads
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/va9xLJ0.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/ySyNzqi.png" width="100%"></td>
+  </tr>
+</table>
+
+**Information**  
+Can be found by talking to a Luxuries trader and giving him a meteoric iron knife in his dialogue for a map to this structure.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `spawn`  
+- Spawn Distances: X: 8000 to 9000, Z: 500 to 1500
+- Requires Landform: "veryflat", radius 550
+- Minimal vegetation and adjusted terrain features.
+
+---
+
+## 07 Mansion
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/I3AIlgJ.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/pGfaN9j.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+**Information**  
+Can be found in a chest in the Crossroads story structure near a corpse.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `crossroads`  
+- Spawn Distances: X: 4000 to 5000, Z: 4500 to 5500
+- Requires Landform: "veryflat", radius 200
+- Minimal vegetation and adjusted terrain features.
+
+---
