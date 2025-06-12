@@ -181,3 +181,26 @@
 </table>
 
 ---
+
+## Surface Entrance Ruins
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/iQcAZy1.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/qJP8xJ9.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/XfB7giw.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/TdINckZ.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/lj4XKLR.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/B2CpPB0.png" width="100%"></td>
+  </tr>
+</table>
+
+---
