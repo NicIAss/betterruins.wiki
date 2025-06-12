@@ -2,10 +2,10 @@
 
 **Information**
 
-There are 50 different graves with mostly different loot in the mod. They all have a gravestone on the surface and a chest hidden below.
+18 different waystones and graves.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 850 blocks
+- Minimum Distance Between Structures: 5000 blocks
 
 **Images**
 
@@ -17,7 +17,7 @@ There are 50 different graves with mostly different loot in the mod. They all ha
   </tr>
 </table>
 
-> built by SamGrey & NiclAss
+> built by Bellcross, NiclAss, Ogdred, Quentin
 
 ---
 
@@ -25,10 +25,10 @@ There are 50 different graves with mostly different loot in the mod. They all ha
 
 **Information**
 
-There are 50 different graves with mostly different loot in the mod. They all have a gravestone on the surface and a chest hidden below.
+Desert specific giant monoliths. 3 variants.
 
 **Spawning Information:**
-- Minimum Distance Between Structures: 850 blocks
+- Minimum Distance Between Structures: 40000 blocks
 
 **Images**
 
@@ -40,6 +40,6 @@ There are 50 different graves with mostly different loot in the mod. They all ha
   </tr>
 </table>
 
-> built by SamGrey & NiclAss
+> built by Virrno
 
 ---
