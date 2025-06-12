@@ -34,9 +34,9 @@ Desert specific giant monoliths. 3 variants.
 
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/J6EFGQE.png" width="100%"></td>
-    <td><img src="https://i.imgur.com/q3Sre82.png" width="100%"></td>
-    <td><img src="https://i.imgur.com/JiMq2OE.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/uWVEwDy.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/eUhziIx.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/bk2qnlA.jpeg" width="100%"></td>
   </tr>
 </table>
 
