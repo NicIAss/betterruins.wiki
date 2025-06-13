@@ -134,7 +134,7 @@
 
 **Information**
 
-Desert specific giant monoliths. 3 variants.
+Desert specific giant monoliths. 4 variants.
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 40000 blocks
