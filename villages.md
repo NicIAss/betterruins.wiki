@@ -201,12 +201,8 @@ The Colored Village includes several variations such as the Red Village, Blue Vi
 
 <table>
   <tr>
-    <td><img src="https://imgur.com/lVGD4p0.jpeg" width="100%"></td>
-    <td><img src="https://imgur.com/cytNks5.jpeg" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="https://imgur.com/wgMeoLB.jpeg" width="100%"></td>
-    <td><img src="https://imgur.com/7VktbTs.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/3wsUgFi.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/3wsUgFi.png" width="100%"></td>
   </tr>
 </table>
 
