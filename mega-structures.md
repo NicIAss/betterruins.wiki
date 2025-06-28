@@ -339,7 +339,12 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 **Information**
 
 Inspiration:
-https://upload.wikimedia.org/wikipedia/commons/7/7d/Suecia_3-035_%3B_Visborg_1679.jpg https://upload.wikimedia.org/wikipedia/commons/5/59/Visborgs_slottsmodell.JPG
+
+https://upload.wikimedia.org/wikipedia/commons/7/7d/Suecia_3-035_%3B_Visborg_1679.jpg
+
+https://upload.wikimedia.org/wikipedia/commons/5/59/Visborgs_slottsmodell.JPG
+
+https://www.mittvisby.se/app/uploads/2019/12/wisborgs_slott_10-karta-.jpg
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
