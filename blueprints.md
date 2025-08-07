@@ -227,3 +227,13 @@ These Blueprints are duplicable and reusable (if enabled with config default is 
 <img src="https://i.imgur.com/OYZS3wX.png" width="66%">
 
 ---
+
+### Weaver's Blueprint (carpets)
+
+---
+
+**Image**
+
+<img src="https://i.imgur.com/eYl3rNS.png" width="66%">
+
+---
