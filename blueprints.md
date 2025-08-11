@@ -202,6 +202,10 @@ These Blueprints are duplicable and reusable (if enabled with config default is 
 
 ---
 
+**Dedicated Locations**
+
+Can be found in 2 large ruins which can randomily generate around the map.
+
 **Image**
 
 <img src="https://i.imgur.com/EX6MMzn.png" width="66%">
