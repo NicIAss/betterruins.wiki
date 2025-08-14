@@ -1,243 +1,214 @@
-**Description**
+**Description**  
 
-These Blueprints are duplicable and reusable (if enabled with config default is false), containing the secrets of forgotten recipes crafted by masters of their trade.
-
----
-
-## Variants
+These Blueprints are duplicable and reusable (if enabled with config default is false), containing the secrets of forgotten recipes crafted by masters of their trade.  
+Most blueprints can be randomly in any ruin.
 
 ---
 
-### Gatekeeper's Blueprint (doors)
+## Variants  
 
 ---
 
-**Image**
+### Gatekeeper's Blueprint (doors)  
 
-<img src="https://i.imgur.com/6FIi3Xv.png" width="66%">
+**Dedicated Locations**  
+Can be found in Forlorn Hope – Tower, Prisons, University, Large Ruins, and Medium Ruins.  
 
----
-
-### Carpenter's Bed Blueprint (beds)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/gQ58DDe.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/6FIi3Xv.png" width="66%">  
 
 ---
 
-### Bookbinder's Blueprint (books)
+### Carpenter's Bed Blueprint (beds)  
+
+**Dedicated Locations**  
+Can be found in Forlorn Hope – Tower.  
+
+**Image**  
+<img src="https://i.imgur.com/gQ58DDe.png" width="66%">  
 
 ---
 
-**Image**
+### Bookbinder's Blueprint (books)  
 
-<img src="https://i.imgur.com/K6eM4Fe.png" width="66%">
+**Dedicated Locations**  
+Can be found in Prisons and University.  
 
----
-
-### Treasure Guardian's Blueprint (chests, display cases)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/QNfbUCZ.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/K6eM4Fe.png" width="66%">  
 
 ---
 
-### Storagemaster's Blueprint (decorative crates, barrels, tanks, coffins)
+### Treasure Guardian's Blueprint (chests, display cases)  
+
+**Dedicated Locations**  
+Can be found in Prisons and University.  
+
+**Image**  
+<img src="https://i.imgur.com/QNfbUCZ.png" width="66%">  
 
 ---
 
-**Image**
+### Storagemaster's Blueprint (decorative crates, barrels, tanks, coffins)  
 
-<img src="https://i.imgur.com/pISfh4a.png" width="66%">
+**Dedicated Locations**  
+Can be found in University.  
 
----
-
-### Lampwright's Blueprint (gaslamps)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/ndQWW89.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/pISfh4a.png" width="66%">  
 
 ---
 
-### Metalworker's Jonaslamp Blueprint (jonaslamps)
+### Lampwright's Blueprint (gaslamps)  
+
+**Dedicated Locations**  
+Can be found in University.  
+
+**Image**  
+<img src="https://i.imgur.com/ndQWW89.png" width="66%">  
 
 ---
 
-**Image**
+### Metalworker's Jonaslamp Blueprint (jonaslamps)  
 
-<img src="https://i.imgur.com/KdMmrIt.png" width="66%">
+**Dedicated Locations**  
+Can be found in Forlorn Hope – Tower.  
 
----
-
-### Flagmaker's Banner Blueprint (banners)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/6OcirC8.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/KdMmrIt.png" width="66%">  
 
 ---
 
-### Joiner's Table Blueprint (tables, chairs)
+### Flagmaker's Banner Blueprint (banners)  
+
+**Dedicated Locations**  
+Can be found in University.  
+
+**Image**  
+<img src="https://i.imgur.com/6OcirC8.png" width="66%">  
 
 ---
 
-**Image**
+### Joiner's Table Blueprint (tables, chairs)  
 
-<img src="https://i.imgur.com/i03HvVC.png" width="66%">
+**Dedicated Locations**  
+Can be found in Prisons.  
 
----
-
-### Stonemason's Blueprint (stone)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/TurU47B.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/i03HvVC.png" width="66%">  
 
 ---
 
-### Lumberwright's Blueprint (wood)
+### Stonemason's Blueprint (stone)  
+
+**Dedicated Locations**  
+Can be found in University, Large Ruins, and Medium Ruins.  
+
+**Image**  
+<img src="https://i.imgur.com/TurU47B.png" width="66%">  
 
 ---
 
-**Image**
+### Lumberwright's Blueprint (wood)  
 
-<img src="https://i.imgur.com/tPXFK4W.png" width="66%">
-
----
-
-### Relic Stonemason's Blueprint (ancient stone)
+**Image**  
+<img src="https://i.imgur.com/tPXFK4W.png" width="66%">  
 
 ---
 
-**Image**
+### Relic Stonemason's Blueprint (ancient stone)  
 
-<img src="https://i.imgur.com/IZWzT94.png" width="66%">
-
----
-
-### Chandler's Blueprint (candles, lanterns)
+**Image**  
+<img src="https://i.imgur.com/IZWzT94.png" width="66%">  
 
 ---
 
-**Image**
+### Chandler's Blueprint (candles, lanterns)  
 
-<img src="https://i.imgur.com/A40NJ90.png" width="66%">
-
----
-
-### Paver's Road Blueprint (road blocks)
+**Image**  
+<img src="https://i.imgur.com/A40NJ90.png" width="66%">  
 
 ---
 
-**Image**
+### Paver's Road Blueprint (road blocks)  
 
-<img src="https://i.imgur.com/aeTwAf2.png" width="66%">
-
----
-
-### Tinkerer's Part Blueprint (jonasparts)
+**Image**  
+<img src="https://i.imgur.com/aeTwAf2.png" width="66%">  
 
 ---
 
-**Image**
+### Tinkerer's Part Blueprint (jonasparts)  
 
-<img src="https://i.imgur.com/PprRsRx.png" width="66%">
+**Dedicated Locations**  
+Can be found in Mines.  
 
----
-
-### Engineer's Assembly Blueprint (jonasassembly)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/fuooqCh.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/PprRsRx.png" width="66%">  
 
 ---
 
-### Machinist's Mechanism Blueprint (mechanical parts)
+### Engineer's Assembly Blueprint (jonasassembly)  
+
+**Image**  
+<img src="https://i.imgur.com/fuooqCh.png" width="66%">  
 
 ---
 
-**Image**
+### Machinist's Mechanism Blueprint (mechanical parts)  
 
-<img src="https://i.imgur.com/iPT5ABC.png" width="66%">
+**Dedicated Locations**  
+Can be found in University.  
 
----
-
-### Roofing Master's Blueprint (roofing blocks and beams)
-
----
-
-**Image**
-
-<img src="https://i.imgur.com/v7eYhX3.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/iPT5ABC.png" width="66%">  
 
 ---
 
-### Temporal Transfigurator Blueprint (Texture Flipper)
+### Roofing Master's Blueprint (roofing blocks and beams)  
+
+**Dedicated Locations**  
+Can be found in University.  
+
+**Image**  
+<img src="https://i.imgur.com/v7eYhX3.png" width="66%">  
 
 ---
 
-**Image**
+### Temporal Transfigurator Blueprint (Texture Flipper)  
 
-<img src="https://i.imgur.com/7RyKf11.png" width="66%">
+**Dedicated Locations**  
+Can be found in University.  
 
----
-
-### Palisade Builder's Blueprint (Palisade)
-
----
-
-**Dedicated Locations**
-
-Can be found in 2 large ruins which can randomily generate around the map.
-
-**Image**
-
-<img src="https://i.imgur.com/EX6MMzn.png" width="66%">
+**Image**  
+<img src="https://i.imgur.com/7RyKf11.png" width="66%">  
 
 ---
 
-### Farmer's Blueprint (Terra preta)
+### Palisade Builder's Blueprint (Palisade)  
+
+**Dedicated Locations**  
+Can be found in 2 large ruins which can randomly generate around the map.  
+
+**Image**  
+<img src="https://i.imgur.com/EX6MMzn.png" width="66%">  
 
 ---
 
-**Image**
+### Farmer's Blueprint (Terra preta)  
 
-<img src="https://i.imgur.com/nEdgMed.png" width="66%">
-
----
-
-### Shipwright's Blueprint (ropes & boat parts)
+**Image**  
+<img src="https://i.imgur.com/nEdgMed.png" width="66%">  
 
 ---
 
-**Image**
+### Shipwright's Blueprint (ropes & boat parts)  
 
-<img src="https://i.imgur.com/OYZS3wX.png" width="66%">
-
----
-
-### Weaver's Blueprint (carpets)
+**Image**  
+<img src="https://i.imgur.com/OYZS3wX.png" width="66%">  
 
 ---
 
-**Image**
+### Weaver's Blueprint (carpets)  
 
-<img src="https://i.imgur.com/eYl3rNS.png" width="66%">
-
----
+**Image**  
+<img src="https://i.imgur.com/eYl3rNS.png" width="66%">  
