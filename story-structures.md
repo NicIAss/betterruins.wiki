@@ -16,6 +16,8 @@ These are story-related structures that appear in the world under specific condi
   </tr>
 </table>
 
+> built by NiclAss
+
 **Information**  
 Can be found by talking to a Luxuries trader and giving him 10 rusty gears in his dialogue for a map to this structure.
 You can find a new map in the top room of the tower in a aged treasure chest on a table.
@@ -41,6 +43,8 @@ You can find a new map in the top room of the tower in a aged treasure chest on 
     <td><img src="https://i.imgur.com/4hueyy6.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by Tiggetagg (help by Dampus)
 
 **Information**  
 Can be located by a map found in the top room of the forlornhopetower in a aged treasure chest on a table.
@@ -72,6 +76,8 @@ Can be located by a map found in the top room of the forlornhopetower in a aged 
   </tr>
 </table>
 
+> built by Tiggetagg (help by Dampus, Bellcross, Virrno, NiclAss)
+
 **Information**  
 Can be found by talking to a Luxuries trader and giving him a Large Intact Globe found in other ruins all around the map.
 
@@ -96,6 +102,8 @@ Can be found by talking to a Luxuries trader and giving him a Large Intact Globe
   </tr>
 </table>
 
+> built by StAdrian (hidden area by QPTech and NiclAss)
+
 **Information**  
 Is spawning close to spawn so can be found randomly or you can find a map to it in any ruin randomly.
 
@@ -119,6 +127,8 @@ Is spawning close to spawn so can be found randomly or you can find a map to it 
     <td><img src="https://i.imgur.com/NccFAIS.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by FreianOfVoid
 
 **Information**  
 Can be found randomly or you can find a map to it in any ruin randomly.
@@ -147,6 +157,8 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
   </tr>
 </table>
 
+> built by Tiggetagg
+
 **Information**  
 Can be found by talking to a Luxuries trader and giving him a meteoric iron knife in his dialogue for a map to this structure.
 
@@ -171,6 +183,8 @@ Can be found by talking to a Luxuries trader and giving him a meteoric iron knif
     <td><img src="https://i.imgur.com/pGfaN9j.jpeg" width="100%"></td>
   </tr>
 </table>
+
+> built by FreianOfVoid
 
 **Information**  
 Can be found in a chest in the Crossroads story structure near a corpse.
