@@ -155,6 +155,10 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
     <td><img src="https://i.imgur.com/va9xLJ0.png" width="100%"></td>
     <td><img src="https://i.imgur.com/ySyNzqi.png" width="100%"></td>
   </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/6bxGL8H.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/IQhRzoh.jpeg" width="100%"></td>
+  </tr>
 </table>
 
 > built by Tiggetagg
