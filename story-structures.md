@@ -124,7 +124,12 @@ Is spawning close to spawn so can be found randomly or you can find a map to it 
 
 <table>
   <tr>
+    <td><img src="https://i.imgur.com/b1gCB7z.jpeg" width="100%"></td>
     <td><img src="https://i.imgur.com/NccFAIS.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/iSVl2cZ.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/5b7X8x4.jpeg" width="100%"></td>
   </tr>
 </table>
 
