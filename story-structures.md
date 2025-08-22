@@ -1,5 +1,3 @@
-# Story Structures
-
 These are story-related structures that appear in the world under specific conditions. Each structure includes information about where and how it spawns, as well as its overall placement in the progression of your world exploration. Use this page as a reference to understand where you might encounter them, and what to expect when you get there.
 
 ---
