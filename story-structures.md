@@ -97,6 +97,11 @@ Can be found by talking to a Luxuries trader and giving him a Large Intact Globe
 <table>
   <tr>
     <td><img src="https://i.imgur.com/YLoTh2F.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/e2W4DqE.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/TBzyXfM.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/5k5WMUB.jpeg" width="100%"></td>
   </tr>
 </table>
 
