@@ -189,6 +189,10 @@ Can be found by talking to a Luxuries trader and giving him a meteoric iron knif
     <td><img src="https://i.imgur.com/I3AIlgJ.jpeg" width="100%"></td>
     <td><img src="https://i.imgur.com/pGfaN9j.jpeg" width="100%"></td>
   </tr>
+  <tr>
+    <td><img src="https://i.imgur.com/wGCuRIh.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/u6lxsC8.jpeg" width="100%"></td>
+  </tr>
 </table>
 
 > built by FreianOfVoid
