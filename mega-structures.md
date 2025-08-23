@@ -150,7 +150,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
-**Video**
+**Videos**
 
 [![Wolfstone Castle](https://markdown-videos-api.jorgenkh.no/youtube/SgNG1hm-SgU)](https://youtu.be/SgNG1hm-SgU)
 
@@ -233,6 +233,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+**Videos**
+
+[![ForlornHopeTower1](https://markdown-videos-api.jorgenkh.no/youtube/Q6wyQW6uK60?si=NUlmel00VN4AF51-)](https://youtu.be/Q6wyQW6uK60?si=NUlmel00VN4AF51-)
+
 **Images**
 
 <table>
@@ -244,10 +248,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 </table>
 
 > built by NiclAss
-
-**Videos**
-
-[Vintage Story Best Builds 34 The Tower Of Forlorn Hope by Ashantin](https://youtu.be/Q6wyQW6uK60?si=NUlmel00VN4AF51-)
 
 **Information**
 
@@ -261,6 +261,9 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+**Videos**
+
+[Vintage Story Best Builds 30 Dampus' Better Ruins Glorious Cathedral (Spoilers) by Ashantin](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
 **Images**
 
 <table>
@@ -273,10 +276,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 > built by Dampus, (Rowly, NiclAss)
 
 > ruinified by NiclAss
-
-**Videos**
-
-[Vintage Story Best Builds 30 Dampus' Better Ruins Glorious Cathedral (Spoilers) by Ashantin](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
 
 **Information**
 
