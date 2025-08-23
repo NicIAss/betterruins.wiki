@@ -245,6 +245,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by NiclAss
 
+**Videos**
+
+[Vintage Story Best Builds 34 The Tower Of Forlorn Hope by Ashantin](https://youtu.be/Q6wyQW6uK60?si=NUlmel00VN4AF51-)
+
 **Information**
 
 **Spawning Information:**
@@ -270,7 +274,7 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > ruinified by NiclAss
 
-**Images**
+**Videos**
 
 [Vintage Story Best Builds 30 Dampus' Better Ruins Glorious Cathedral (Spoilers) by Ashantin](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
 
@@ -296,6 +300,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > built by Virrno
 
+**Videos**
+
+[Vintage Story Best Builds 32 Virrrrnogamer's Glasshouse - Mastery Of Light & Darkness by Ashantin](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
+
 **Information**
 
 **Spawning Information:**
@@ -317,6 +325,11 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 </table>
 
 > built by Marlim
+
+**Videos**
+
+[Vintage Story Best Builds 33 The Library & The Desperation To Preserve Knowledge by Ashantin](https://youtu.be/YLeIpnyf-Bo?si=5yMprD7r07nYDKK7)
+
 
 **Information**
 
@@ -391,6 +404,11 @@ https://www.mittvisby.se/app/uploads/2019/12/wisborgs_slott_10-karta-.jpg
 </table>
 
 > built by Dampus
+
+**Videos**
+
+[Vintage Story Best Builds 31 Dampus Better Ruins Aquaduct & Story by Ashantin](https://youtu.be/D_TuPXtzPpk?si=jMLq78URRbdESV2x)
+
 
 **Information**
 
