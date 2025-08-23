@@ -270,6 +270,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 > ruinified by NiclAss
 
+**Images**
+
+[Vintage Story Best Builds 30 Dampus' Better Ruins Glorious Cathedral (Spoilers) by Ashantin](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
+
 **Information**
 
 **Spawning Information:**
