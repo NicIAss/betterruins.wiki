@@ -263,7 +263,8 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 **Videos**
 
-[Vintage Story Best Builds 30 Dampus' Better Ruins Glorious Cathedral (Spoilers) by Ashantin](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
+[![GiantCathedral1](https://markdown-videos-api.jorgenkh.no/youtube/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)](https://youtu.be/N9teZWi_rWo?si=3CZXF_k48Gy1V-fP)
+
 **Images**
 
 <table>
@@ -289,6 +290,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+**Videos**
+
+[![ShoppingCentre1](https://markdown-videos-api.jorgenkh.no/youtube/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
+
 **Images**
 
 <table>
@@ -298,10 +303,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 </table>
 
 > built by Virrno
-
-**Videos**
-
-[Vintage Story Best Builds 32 Virrrrnogamer's Glasshouse - Mastery Of Light & Darkness by Ashantin](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
 
 **Information**
 
@@ -314,6 +315,10 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 
 ---
 
+**Videos**
+
+[![Undergroundlibrary1](https://markdown-videos-api.jorgenkh.no/youtube/YLeIpnyf-Bo?si=5yMprD7r07nYDKK7)](https://youtu.be/YLeIpnyf-Bo?si=5yMprD7r07nYDKK7)
+
 **Images**
 
 <table>
@@ -324,11 +329,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 </table>
 
 > built by Marlim
-
-**Videos**
-
-[Vintage Story Best Builds 33 The Library & The Desperation To Preserve Knowledge by Ashantin](https://youtu.be/YLeIpnyf-Bo?si=5yMprD7r07nYDKK7)
-
 
 **Information**
 
