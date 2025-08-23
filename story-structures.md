@@ -6,6 +6,10 @@ These are story-related structures that appear in the world under specific condi
 
 ---
 
+**Videos**
+
+[![ForlornHopeTower1](https://markdown-videos-api.jorgenkh.no/youtube/Q6wyQW6uK60?si=NUlmel00VN4AF51-)](https://youtu.be/Q6wyQW6uK60?si=NUlmel00VN4AF51-)
+
 **Images**
 
 <table>
