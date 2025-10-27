@@ -217,3 +217,55 @@ Can be found in a chest in the Crossroads story structure near a corpse.
 - Minimal vegetation and adjusted terrain features.
 
 ---
+
+## 08 The Panopticon
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/WHPq7lE.jpeg" width="100%"></td>
+    <td><img src="https://i.imgur.com/6NfOHGD.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by Virrno
+
+**Information**  
+Can be found in a vessel in the Crossroads story structure.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `crossroads`  
+- Requires Landform: "veryflat", radius 200
+- Minimal vegetation and adjusted terrain features.
+
+---
+
+## 09 Huaca
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/hceJVTe.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/8urnZOy.png" width="100%"></td>
+  </tr>
+</table>
+
+> built by Yapludepatte
+
+**Information**  
+Can be found in a vessel in the Crossroads story structure.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `crossroads`  
+- Requires Landform: "veryflat", radius 500
+- Minimal vegetation and adjusted terrain features.
+
+---
