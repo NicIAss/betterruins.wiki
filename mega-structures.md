@@ -458,3 +458,48 @@ https://www.mittvisby.se/app/uploads/2019/12/wisborgs_slott_10-karta-.jpg
 
 ---
 
+## 20 Roman Bathhouse
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_romanbathhouse/2025-10-03_22-37-02.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_romanbathhouse/2025-10-03_22-38-14.jpg?raw=true" width="100%"></td>
+  </tr>
+</table>
+
+> built by Virrno
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+- Warm climate specific
+
+---
+
+## 21 Palace of Nestor
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_palaceofnestor/2025-10-24_16-04-50.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_palaceofnestor/2025-10-24_16-05-06.jpg?raw=true" width="100%"></td>
+  </tr>
+</table>
+
+> built by Nybygget
+
+**Information**
+
+**Spawning Information:**
+- Minimum Distance Between Structures: 5000 blocks
+
+---
+
