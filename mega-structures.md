@@ -52,7 +52,7 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 
 ---
 
-## 03 Nordic House
+## 03 Palace of Nestor
 
 ---
 
@@ -60,18 +60,16 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/T6KlVWe.jpeg" width="100%"></td>
-    <td><img src="https://i.imgur.com/NEZZ82K.jpeg" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_house_of_usher/2025-10-29_20-58-12.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/mega_house_of_usher/2025-10-29_20-58-50.jpg?raw=true" width="100%"></td>
   </tr>
 </table>
 
-> built by Boitameu
-
-> ruinified by NiclAss
+> built by Virrno
 
 **Information**
 
-An old, abandoned Nordic house with underground rooms containing enemies and loot.
+Bigger ruined house.
 
 **Spawning Information:**
 - Minimum Distance Between Structures: 5000 blocks
