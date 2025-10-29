@@ -45,11 +45,11 @@ The Forest Village is designed with a rustic, woodland theme, incorporating elem
 
 <table>
   <tr>
-    <td><img src="https://imgur.com/1TkWbX0.jpeg" width="100%"></td>
-    <td><img src="https://imgur.com/LNIYVyR.jpeg" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/newvirrnowindmill.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_19-58-47.jpg?raw=true" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://imgur.com/l1V8W9o.jpeg" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_19-56-36.jpg?raw=true" width="100%"></td>
     <td><img src="https://imgur.com/ZrYywhc.jpeg" width="100%"></td>
   </tr>
   <tr>
@@ -57,8 +57,8 @@ The Forest Village is designed with a rustic, woodland theme, incorporating elem
     <td><img src="https://imgur.com/Nu1F3MU.jpeg" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://imgur.com/uhRAMB2.jpeg" width="100%"></td>
-    <td><img src="https://imgur.com/W6HoB1C.jpeg" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_20-07-17.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_20-07-51.jpg?raw=true" width="100%"></td>
   </tr>
 </table>
 
