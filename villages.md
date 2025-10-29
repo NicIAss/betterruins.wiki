@@ -53,10 +53,6 @@ The Forest Village is designed with a rustic, woodland theme, incorporating elem
     <td><img src="https://imgur.com/ZrYywhc.jpeg" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://imgur.com/o2DIjKJ.jpeg" width="100%"></td>
-    <td><img src="https://imgur.com/Nu1F3MU.jpeg" width="100%"></td>
-  </tr>
-  <tr>
     <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_20-07-17.jpg?raw=true" width="100%"></td>
     <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/medium_and_large_ruins/2025-10-03_20-07-51.jpg?raw=true" width="100%"></td>
   </tr>
