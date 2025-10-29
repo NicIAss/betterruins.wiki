@@ -205,3 +205,24 @@ The Colored Village includes several variations such as the Red Village, Blue Vi
 > built by Femursnapper
 
 ---
+
+## Village Stones RowdyArt
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/village-stones/2025-09-27_14-18-36.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/village-stones/2025-09-27_14-19-34.jpg?raw=true" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/village-stones/2025-09-27_14-26-29.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/village-stones/2025-09-27_14-28-50.jpg?raw=true" width="100%"></td>
+  </tr>
+</table>
+
+> built by RowdyArt
+
+---
