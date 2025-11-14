@@ -14,6 +14,10 @@ Most blueprints can be randomly in any ruin.
 **Dedicated Locations**  
 Can be found in Forlorn Hope – Tower, Prisons.  
 
+**Worldgen files**  
+- `prison-3-medium`  
+- `brforlornhopetower`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/1f50718c-6119-4d78-b902-29a0053751d3" width="66%">  
 
@@ -23,6 +27,9 @@ Can be found in Forlorn Hope – Tower, Prisons.
 
 **Dedicated Locations**  
 Can be found in Forlorn Hope – Tower.  
+
+**Worldgen files**  
+- `brforlornhopetower`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/d371b3a6-9263-4f9c-945d-f0ea7ed4307b" width="66%">  
@@ -35,15 +42,17 @@ Can be found in Forlorn Hope – Tower.
 **Dedicated Locations**  
 Can be found in Prisons and University.  
 
+**Worldgen files**  
+- `virrno1`  
+- `brsunrift`  
+- `houseofusher-virrno-o7`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/d1150319-d495-469c-96e5-cfdbc51da955" width="66%">  
 
 ---
 
 ### Treasure Guardian's Blueprint (chests, display cases)  
-
-**Dedicated Locations**  
-Can be found in Prisons and University.  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/3e7dd372-0edb-41e0-b157-84db1596e9f7" width="66%">  
@@ -54,6 +63,9 @@ Can be found in Prisons and University.
 
 **Dedicated Locations**  
 Can be found in University.  
+
+**Worldgen files**  
+- `bruniversity`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/9a6e6ea4-cb03-45d8-aaa4-d28cac3757c7" width="66%">  
@@ -66,6 +78,9 @@ Can be found in University.
 **Dedicated Locations**  
 Can be found in University.  
 
+**Worldgen files**  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/2e98ef5a-72ed-4fe8-9ffa-16979c401d24" width="66%">  
 
@@ -75,6 +90,9 @@ Can be found in University.
 
 **Dedicated Locations**  
 Can be found in Forlorn Hope – Tower.  
+
+**Worldgen files**  
+- `brforlornhopetower`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/c67e1842-e02e-44af-a6ed-be34e399cb89" width="66%">
@@ -86,6 +104,9 @@ Can be found in Forlorn Hope – Tower.
 **Dedicated Locations**  
 Can be found in University.  
 
+**Worldgen files**  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/e83fdb4b-9454-4f38-80dc-bcc742867a5d" width="66%">  
 
@@ -95,6 +116,11 @@ Can be found in University.
 
 **Dedicated Locations**  
 Can be found in Prisons.  
+
+**Worldgen files**  
+- `virrno1`  
+- `brthepanopticon`  
+- `bruniversity`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/60f2d6db-2231-4899-b35b-18673849824a" width="66%">  
@@ -106,6 +132,14 @@ Can be found in Prisons.
 **Dedicated Locations**  
 Can be found in University, Large Ruins, and Medium Ruins.  
 
+**Worldgen files**  
+- `desertclimate-o4-femursnapper-japoasis`  
+- `mediumruins-femursnapper-o3-1004`  
+- `mediumruins-femursnapper-o4-1001`  
+- `brsunrift`  
+- `bruniversity`  
+- `brthepanopticon`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/8690589b-9c7f-4234-a046-ef2c5f7a1886" width="66%">  
 
@@ -113,12 +147,21 @@ Can be found in University, Large Ruins, and Medium Ruins.
 
 ### Lumberwright's Blueprint (wood)  
 
+**Worldgen files**  
+- `0801-par-largeruin-o5`  
+- `palaceofnestor-nybygget-o5`  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/338821ee-62dc-4bc5-aa0d-d8d8fc0b01b7" width="66%">  
 
 ---
 
 ### Relic Stonemason's Blueprint (ancient stone)  
+
+**Worldgen files**  
+- `desertclimate-o4-femursnapper-japoasis`  
+- `virrnos-romanbathhouse-o8`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/662bd16d-954a-462a-9624-aae99708fb6e" width="66%">  
@@ -134,6 +177,11 @@ Can be found in University, Large Ruins, and Medium Ruins.
 
 ### Paver's Road Blueprint (road blocks)  
 
+**Worldgen files**  
+- `brforlornhopedungeon`  
+- `brthepanopticon`  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/2d0a492a-eac8-4bc3-81a8-c8c52dedab14" width="66%">  
 
@@ -144,12 +192,20 @@ Can be found in University, Large Ruins, and Medium Ruins.
 **Dedicated Locations**  
 Can be found in Mines.  
 
+**Worldgen files**  
+- `0408-virrno-largeruin-o7`  
+- `brsunrift`  
+- `brmine`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/0a91c3cb-2cf6-4e7e-a7f9-30b736f14a14" width="66%">  
 
 ---
 
 ### Engineer's Assembly Blueprint (jonasassembly)  
+
+**Worldgen files**  
+- `brthepanopticon`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/0312a70c-7f18-4f63-8f1c-3778d1ada02a" width="66%">  
@@ -161,6 +217,11 @@ Can be found in Mines.
 **Dedicated Locations**  
 Can be found in University.  
 
+**Worldgen files**  
+- `brsunrift`  
+- `brthepanopticon`  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/f9809fa6-5dd1-43ce-8fdc-53d1713e32db" width="66%">  
 
@@ -171,6 +232,10 @@ Can be found in University.
 **Dedicated Locations**  
 Can be found in University.  
 
+**Worldgen files**  
+- `brthepanopticon`  
+- `bruniversity`  
+
 **Image**  
 <img src="https://github.com/user-attachments/assets/a5b336bf-608f-421f-9558-423069fcfa3f" width="66%">  
 
@@ -180,6 +245,9 @@ Can be found in University.
 
 **Dedicated Locations**  
 Can be found in University.  
+
+**Worldgen files**  
+- `bruniversity`  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/030bf736-0683-44df-9eda-07690618bda3" width="66%">  
