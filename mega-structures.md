@@ -52,7 +52,7 @@ A researcher explored ancient ruins hit by a meteor and discovered a mysterious 
 
 ---
 
-## 03 Palace of Nestor
+## 03 House of Usher
 
 ---
 
