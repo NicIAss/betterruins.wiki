@@ -12,7 +12,7 @@ Most blueprints can be randomly in any ruin.
 ### Gatekeeper's Blueprint (doors)  
 
 **Dedicated Locations**  
-Can be found in Forlorn Hope – Tower, Prisons, University, Large Ruins, and Medium Ruins.  
+Can be found in Forlorn Hope – Tower, Prisons.  
 
 **Image**  
 <img src="https://github.com/user-attachments/assets/1f50718c-6119-4d78-b902-29a0053751d3" width="66%">  
