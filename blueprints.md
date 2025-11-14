@@ -15,7 +15,7 @@ Most blueprints can be randomly in any ruin.
 Can be found in Forlorn Hope – Tower, Prisons, University, Large Ruins, and Medium Ruins.  
 
 **Image**  
-<img src="https://i.imgur.com/6FIi3Xv.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/1f50718c-6119-4d78-b902-29a0053751d3" width="66%">  
 
 ---
 
@@ -25,9 +25,10 @@ Can be found in Forlorn Hope – Tower, Prisons, University, Large Ruins, and Me
 Can be found in Forlorn Hope – Tower.  
 
 **Image**  
-<img src="https://i.imgur.com/gQ58DDe.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/d371b3a6-9263-4f9c-945d-f0ea7ed4307b" width="66%">  
 
 ---
+
 
 ### Bookbinder's Blueprint (books)  
 
@@ -35,7 +36,7 @@ Can be found in Forlorn Hope – Tower.
 Can be found in Prisons and University.  
 
 **Image**  
-<img src="https://i.imgur.com/K6eM4Fe.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/d1150319-d495-469c-96e5-cfdbc51da955" width="66%">  
 
 ---
 
@@ -45,7 +46,7 @@ Can be found in Prisons and University.
 Can be found in Prisons and University.  
 
 **Image**  
-<img src="https://i.imgur.com/QNfbUCZ.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/3e7dd372-0edb-41e0-b157-84db1596e9f7" width="66%">  
 
 ---
 
@@ -55,9 +56,10 @@ Can be found in Prisons and University.
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/pISfh4a.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/9a6e6ea4-cb03-45d8-aaa4-d28cac3757c7" width="66%">  
 
 ---
+
 
 ### Lampwright's Blueprint (gaslamps)  
 
@@ -65,7 +67,7 @@ Can be found in University.
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/ndQWW89.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/2e98ef5a-72ed-4fe8-9ffa-16979c401d24" width="66%">  
 
 ---
 
@@ -75,17 +77,17 @@ Can be found in University.
 Can be found in Forlorn Hope – Tower.  
 
 **Image**  
-<img src="https://i.imgur.com/KdMmrIt.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/c67e1842-e02e-44af-a6ed-be34e399cb89" width="66%">
 
 ---
 
-### Flagmaker's Banner Blueprint (banners)  
+### Flagmaker's Banner Blueprint (banners)
 
 **Dedicated Locations**  
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/6OcirC8.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/e83fdb4b-9454-4f38-80dc-bcc742867a5d" width="66%">  
 
 ---
 
@@ -95,7 +97,7 @@ Can be found in University.
 Can be found in Prisons.  
 
 **Image**  
-<img src="https://i.imgur.com/i03HvVC.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/60f2d6db-2231-4899-b35b-18673849824a" width="66%">  
 
 ---
 
@@ -105,35 +107,35 @@ Can be found in Prisons.
 Can be found in University, Large Ruins, and Medium Ruins.  
 
 **Image**  
-<img src="https://i.imgur.com/TurU47B.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/8690589b-9c7f-4234-a046-ef2c5f7a1886" width="66%">  
 
 ---
 
 ### Lumberwright's Blueprint (wood)  
 
 **Image**  
-<img src="https://i.imgur.com/tPXFK4W.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/338821ee-62dc-4bc5-aa0d-d8d8fc0b01b7" width="66%">  
 
 ---
 
 ### Relic Stonemason's Blueprint (ancient stone)  
 
 **Image**  
-<img src="https://i.imgur.com/IZWzT94.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/662bd16d-954a-462a-9624-aae99708fb6e" width="66%">  
 
 ---
 
 ### Chandler's Blueprint (candles, lanterns)  
 
 **Image**  
-<img src="https://i.imgur.com/A40NJ90.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/c5481683-3946-4de4-9b3f-76fb8607f7ec" width="66%">  
 
 ---
 
 ### Paver's Road Blueprint (road blocks)  
 
 **Image**  
-<img src="https://i.imgur.com/aeTwAf2.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/2d0a492a-eac8-4bc3-81a8-c8c52dedab14" width="66%">  
 
 ---
 
@@ -143,14 +145,14 @@ Can be found in University, Large Ruins, and Medium Ruins.
 Can be found in Mines.  
 
 **Image**  
-<img src="https://i.imgur.com/PprRsRx.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/0a91c3cb-2cf6-4e7e-a7f9-30b736f14a14" width="66%">  
 
 ---
 
 ### Engineer's Assembly Blueprint (jonasassembly)  
 
 **Image**  
-<img src="https://i.imgur.com/fuooqCh.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/0312a70c-7f18-4f63-8f1c-3778d1ada02a" width="66%">  
 
 ---
 
@@ -160,7 +162,7 @@ Can be found in Mines.
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/iPT5ABC.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/f9809fa6-5dd1-43ce-8fdc-53d1713e32db" width="66%">  
 
 ---
 
@@ -170,7 +172,7 @@ Can be found in University.
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/v7eYhX3.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/a5b336bf-608f-421f-9558-423069fcfa3f" width="66%">  
 
 ---
 
@@ -180,7 +182,7 @@ Can be found in University.
 Can be found in University.  
 
 **Image**  
-<img src="https://i.imgur.com/7RyKf11.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/030bf736-0683-44df-9eda-07690618bda3" width="66%">  
 
 ---
 
@@ -190,25 +192,43 @@ Can be found in University.
 Can be found in 2 large ruins which can randomly generate around the map.  
 
 **Image**  
-<img src="https://i.imgur.com/EX6MMzn.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/e7d7b97d-a36b-4707-883d-ed071e85deb7" width="66%">  
 
 ---
+
 
 ### Farmer's Blueprint (Terra preta)  
 
 **Image**  
-<img src="https://i.imgur.com/nEdgMed.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/ae6093de-3115-425a-b113-091b164e24da" width="66%">  
 
 ---
 
 ### Shipwright's Blueprint (ropes & boat parts)  
 
 **Image**  
-<img src="https://i.imgur.com/OYZS3wX.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/d8a6fa42-4418-4e13-9161-7760e2881c19" width="66%">  
 
 ---
+
 
 ### Weaver's Blueprint (carpets)  
 
 **Image**  
-<img src="https://i.imgur.com/eYl3rNS.png" width="66%">  
+<img src="https://github.com/user-attachments/assets/68a6db34-8754-45f8-870c-297ce8977b8a" width="66%">  
+
+---
+
+
+### Artisan's Blueprint (ceramics)  
+
+**Image**  
+<img src="https://github.com/user-attachments/assets/4e9e308b-3539-4ad5-a071-dce1c869a500" width="66%">  
+
+---
+
+
+### Plumber's Blueprint (pipes)  
+
+**Image**  
+<img src="https://github.com/user-attachments/assets/78accf0c-2ae7-46ed-bd77-c14beb24f84e" width="66%">  
