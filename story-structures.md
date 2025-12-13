@@ -269,3 +269,30 @@ Can be found in a vessel in the Crossroads story structure.
 - Minimal vegetation and adjusted terrain features.
 
 ---
+
+## 10 The Sunrift Experiment
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/yODv8kW.png" width="100%"></td>
+    <td><img src="https://i.imgur.com/Ht00kgI.jpeg" width="100%"></td>
+  </tr>
+</table>
+
+> built by Sirayne
+
+**Information**  
+Map can be found by talking to the lux trader and bringing him an Iron Pickaxe.
+Map can also be found in a very rare surface structure.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `spawn`  
+- Requires Landform: "veryflat", radius 300
+- Minimal vegetation and adjusted terrain features.
+
+---
