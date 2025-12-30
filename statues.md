@@ -52,10 +52,10 @@ For both waystones and monoliths this is what you are looking for.
 153: Name: niclass-waystones - Code: game:niclass-waystones - Group: specialwaystones
      YOff: -2 - MinGroupDist: 5000
 ```
+> **Note:** _The numbers here starting with 144 will be individually for every world depending on what other structure mods exist and what version of the mod or vanilla you use. So you will have to print out your structures list to make this work and can not just use it from this wiki page._
 
 These are all the relevant groups for these structures but now they have individual structures behind them so with for example: `/wgen structures list 144` you will get this output:
 
-> **Note:** _The numbers here starting with 144 will be individually for every world depending on what other structure mods exist and what version of the mod or vanilla you use. So you will have to print out your structures list to make this work and can not just use it from this wiki page._
 
 ```
 0: File: monolithfull.json
