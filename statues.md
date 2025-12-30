@@ -199,24 +199,24 @@ https://www.youtube.com/watch?v=T5ijHVoIUbA
 <table>
   <tr>
     <td>
-      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithfull.jpg?raw=true" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithfull.jpg?raw=true" width="50%">
       <br>
       schematics\overground\special\monoliths\desert\monolithfull by Virrno
     </td>
     <td>
-      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithmiddleerosion.jpg?raw=true" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithmiddleerosion.jpg?raw=true" width="50%">
       <br>
       schematics\overground\special\monoliths\desert\monolithmiddleerosion by Virrno
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithsmallerosion.jpg?raw=true" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithsmallerosion.jpg?raw=true" width="50%">
       <br>
       schematics\overground\special\monoliths\desert\monolithsmallerosion by Virrno
     </td>
     <td>
-      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithveryerosion.jpg?raw=true" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithveryerosion.jpg?raw=true" width="50%">
       <br>
       schematics\overground\special\monoliths\desert\monolithveryerosion by Virrno
     </td>
