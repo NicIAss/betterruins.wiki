@@ -1,3 +1,6 @@
+> **Version notice**  
+> This page reflects the BetterRuins mod as of `vX.X.X`
+
 ## Waystones
 
 **Information**
