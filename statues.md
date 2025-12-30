@@ -75,120 +75,113 @@ https://www.youtube.com/watch?v=T5ijHVoIUbA
 <table>
   <tr>
     <td>
-      <img src="https://i.imgur.com/NBg79Bm.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-1.jpg?raw=true" width="100%">
       <br>
-      > by Bellcross
+      waystone-quentin-1 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/UVmDhHJ.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-2.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-2 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/GIqgv1s.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-3.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-3 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/globLR6.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-4.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-4 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/p7a6i3q.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-5.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-5 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/4a29RvU.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-6.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-6 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/VIgiOtY.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-7.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-7 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/xyR6nUp.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-8.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-8 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/DmDzyl1.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-legendarychisel-o3.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-legendarychisel-o3 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/oh1qK3l.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-locusttrap-o1.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-locusttrap-o1 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/JYRwZGe.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-tropical-o8.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-tropical-o8 by Quentin
     </td>
     <td>
-      <img src="https://i.imgur.com/HZTXdKQ.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-whitemarble1-o2.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-quentin-whitemarble1-o2 by Quentin
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/rk14gAR.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-bellcross-o1-4.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-bellcross-o1-4 by Bellcross
     </td>
     <td>
-      <img src="https://i.imgur.com/jl8Adao.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-bellcross-o3-1.jpg?raw=true" width="100%">
       <br>
-      > by Quentin
+      waystone-bellcross-o3-1 by Bellcross
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/dofttBE.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-bellcross-o3-2.jpg?raw=true" width="100%">
       <br>
-      > by Bellcross
+      waystone-bellcross-o3-2 by Bellcross
     </td>
     <td>
-      <img src="https://i.imgur.com/U5UqbYZ.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-bellcross-o3-3.jpg?raw=true" width="100%">
       <br>
-      > by Bellcross
+      waystone-bellcross-o3-3 by Bellcross
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://i.imgur.com/bJ6qpNL.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/3.jpg?raw=true" width="100%">
       <br>
-      > by Bellcross
+      3 by Ogdred
     </td>
     <td>
-      <img src="https://i.imgur.com/aMgfYvT.jpeg" width="100%">
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/riphypi.jpg?raw=true" width="100%">
       <br>
-      > by Ogdred
+      riphypi by NiclAss
     </td>
   </tr>
-  <tr>
-    <td>
-      <img src="https://i.imgur.com/z83lYqp.jpeg" width="100%">
-      <br>
-      > by Niclas
-    </td>
-    
-  </tr>
+
 </table>
 
 ---
