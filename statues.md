@@ -70,7 +70,7 @@ Which then allows you to define your structure and spawn it with the following c
 Video Tutorial can be found here:
 https://www.youtube.com/watch?v=T5ijHVoIUbA
 
-## Waystones
+### Waystones
 
 <table>
   <tr>
@@ -193,7 +193,7 @@ https://www.youtube.com/watch?v=T5ijHVoIUbA
 
 ---
 
-## Monoliths
+### Monoliths
 
 <table>
   <tr>
