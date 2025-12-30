@@ -22,7 +22,7 @@ Information about spawn behavior of monolith can be found [here](https://github.
 
 Schematic files for monoliths can be found [here](https://github.com/NicIAss/betterruins/tree/main/assets/game/worldgen/schematics/overground/special/monoliths)
 
-## Manually spawning
+## Manually Spawning
 
 Video Tutorial can be found here:
 https://www.youtube.com/watch?v=T5ijHVoIUbA
@@ -54,6 +54,7 @@ For both waystones and monoliths this is what you are looking for.
 ```
 
 These are all the relevant groups for these structures but now they have individual structures behind them so with for example: `/wgen structures list 144` you will get this output:
+**Note:** _The numbers here starting with 144 will be individually for every world depending on what other structure mods exist and what version of the mod or vanilla you use. So you will have to print out your structures list to make this work and can not just use it from this wiki page._
 
 ```
 0: File: monolithfull.json
@@ -63,7 +64,7 @@ These are all the relevant groups for these structures but now they have individ
 ```
 
 Which then allows you to define your structure and spawn it with the following command: `/wgen structures spawn 144 0`
-**Note:** Depending on the structure this can spawn above ground level where you then have to `/wgen regen 1` _(Warning this regenerates with a chunk radius of 1 around your player)_ adjust your selected block to change the structures height.
+**Note:** _Depending on the structure this can spawn above ground level where you then have to `/wgen regen 1` _(Warning this regenerates with a chunk radius of 1 around your player)_ adjust your selected block to change the structures height._
 
 Video Tutorial can be found here:
 https://www.youtube.com/watch?v=T5ijHVoIUbA
