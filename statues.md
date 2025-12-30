@@ -1,6 +1,8 @@
 > **Version notice**  
 > This page reflects the BetterRuins mod as of `v0.5.5`
 
+![waystone-quentin-legendarychisel-o3](https://github.com/NicIAss/niclass-images/blob/main/betterruins/waystones/waystone-quentin-legendarychisel-o3.jpg?raw=true)
+
 ## Summary
 
 This pages contains information regarding Waystones and monoliths which are 2 separate categories of spawning in betterruins.
