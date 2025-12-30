@@ -196,13 +196,32 @@ https://www.youtube.com/watch?v=T5ijHVoIUbA
 ### Monoliths
 
 <table>
+<table>
   <tr>
-    <td><img src="https://i.imgur.com/uWVEwDy.png" width="100%"></td>
-    <td><img src="https://i.imgur.com/eUhziIx.png" width="100%"></td>
-    <td><img src="https://i.imgur.com/bk2qnlA.jpeg" width="100%"></td>
+    <td>
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithfull.jpg?raw=true" width="100%">
+      <br>
+      schematics\overground\special\monoliths\desert\monolithfull by Virrno
+    </td>
+    <td>
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithmiddleerosion.jpg?raw=true" width="100%">
+      <br>
+      schematics\overground\special\monoliths\desert\monolithmiddleerosion by Virrno
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithsmallerosion.jpg?raw=true" width="100%">
+      <br>
+      schematics\overground\special\monoliths\desert\monolithsmallerosion by Virrno
+    </td>
+    <td>
+      <img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/monoliths/monolithveryerosion.jpg?raw=true" width="100%">
+      <br>
+      schematics\overground\special\monoliths\desert\monolithveryerosion by Virrno
+    </td>
   </tr>
 </table>
 
-> built by Virrno
 
 ---
