@@ -296,3 +296,54 @@ Map can also be found in a very rare surface structure.
 - Minimal vegetation and adjusted terrain features.
 
 ---
+
+## 11 The Calix Project
+
+---
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/story_calix/2025-12-20_13-58-21.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/story_calix/2025-12-20_16-34-11.jpg?raw=true" width="100%"></td>
+  </tr>
+</table>
+
+> built by Nybygget (Lore by quilladile)
+
+**Information**  
+The map can be found by talking to an agricultural trader and bringing him a gold scythe.
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `spawn`  
+- Requires Landform: "veryflat", radius 300
+- Minimal vegetation and adjusted terrain features.
+
+---
+
+## 12 Shopping Centre
+
+---
+
+**Videos**
+
+[![ShoppingCentre1](https://markdown-videos-api.jorgenkh.no/youtube/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
+
+**Images**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/story_shoppingcentre/2025-12-21_15-19-58.jpg?raw=true" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/story_shoppingcentre/2025-12-21_15-20-21.jpg?raw=true" width="100%"></td>
+  </tr>
+</table>
+
+> built by Virrno
+
+**Spawning Information:**  
+- Placement: SurfaceRuin  
+- Depends on Structure: `spawn`  
+- Requires Landform: "veryflat", radius 200
+- Minimal vegetation and adjusted terrain features.
