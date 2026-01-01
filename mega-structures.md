@@ -282,30 +282,6 @@ This is a ruin based on the real-life [Visingsborg](https://www.spottinghistory.
 - Minimum Distance Between Structures: 5000 blocks
 - Temperature -30°C to -7°C
 
----
-
-## 11 Shopping Centre
-
----
-
-**Videos**
-
-[![ShoppingCentre1](https://markdown-videos-api.jorgenkh.no/youtube/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
-
-**Images**
-
-<table>
-  <tr>
-    <td><img src="https://i.imgur.com/B48tyPY.jpeg" width="100%"></td>
-  </tr>
-</table>
-
-> built by Virrno
-
-**Information**
-
-**Spawning Information:**
-- Minimum Distance Between Structures: 5000 blocks
 
 ---
 
