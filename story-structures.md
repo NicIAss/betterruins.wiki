@@ -6,11 +6,9 @@ These are story-related structures that appear in the world under specific condi
 
 ---
 
-**Videos**
+**Youtube Video:**
 
-[![ForlornHopeTower1](https://markdown-videos-api.jorgenkh.no/youtube/Q6wyQW6uK60?si=NUlmel00VN4AF51-)](https://youtu.be/Q6wyQW6uK60?si=NUlmel00VN4AF51-)
-
-**Images**
+[![ForlornHopeTower](https://img.youtube.com/vi/Q6wyQW6uK60/hqdefault.jpg)](https://www.youtube.com/watch?v=Q6wyQW6uK60)
 
 <table>
   <tr>
@@ -22,15 +20,10 @@ These are story-related structures that appear in the world under specific condi
 
 **Information**  
 Can be found by talking to a Luxuries trader and giving him 10 rusty gears in his dialogue for a map to this structure.
-You can find a new map in the top room of the tower in a aged treasure chest on a table.
+You can find a new map in the top room of the tower in a aged chest on a table.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Spawn Distances: X: 8000 to 9000, Z: 500 to 1500  
-- Requires Landform: "cold glaciers", radius 400  
-- Forced Temperature: -9°C  
-- Reduced generation of other terrain features to give it a more desolate environment.
+**Technical Informations:**  
+Spawns a cold glacier landform around it with a forced temperature of -9°C
 
 ---
 
@@ -38,34 +31,25 @@ You can find a new map in the top room of the tower in a aged treasure chest on 
 
 ---
 
-**Images**
-
 <table>
   <tr>
     <td><img src="https://i.imgur.com/4hueyy6.jpeg" width="100%"></td>
   </tr>
 </table>
 
-> built by Tiggetagg (help by Dampus)
+> built by Tiggetagg
 
 **Information**  
-Can be located by a map found in the top room of the forlornhopetower in a aged treasure chest on a table.
+Can be located by a map found in the top room of the forlornhopetower in a aged chest on a table.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `largeforlornhopetower`  
-- Spawn Distances: X: 4000 to 5000, Z: 4000 to 5000  
-- Requires Landform: "cold glaciers", radius 500  
-- Forced Rainfall: 134, Forced Temperature: -14°C  
-- Adjusted terrain generation categories for a harsher, more foreboding environment.
+**Technical Informations:**  
+Spawns a cold glacier landform around it with a forced temperature of -9°C
 
 ---
 
 ## 03 University
 
 ---
-
-**Images**
 
 <table>
   <tr>
@@ -83,20 +67,17 @@ Can be located by a map found in the top room of the forlornhopetower in a aged 
 **Information**  
 Can be found by talking to a Luxuries trader and giving him a Large Intact Globe found in other ruins all around the map.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Spawn Distances: X: 5000 to 6000, Z: 7500 to 8500  
-- Requires Landform: "veryflat", radius 400  
-- Adjusted resource generation for a more open, scholarly atmosphere.
-
 ---
 
 ## 04 Coal Mine
 
 ---
 
-**Images**
+
+**Youtube Video:**
+
+[![CoalMine2](https://img.youtube.com/vi/mna00uxBp8k/hqdefault.jpg)](https://www.youtube.com/watch?v=mna00uxBp8k)
+[![CoalMine1](https://img.youtube.com/vi/3O5A8v1WF7k/hqdefault.jpg)](https://www.youtube.com/watch?v=3O5A8v1WF7k)
 
 <table>
   <tr>
@@ -127,8 +108,6 @@ Is spawning close to spawn so can be found randomly or you can find a map to it 
 
 ---
 
-**Images**
-
 <table>
   <tr>
     <td><img src="https://i.imgur.com/b1gCB7z.jpeg" width="100%"></td>
@@ -143,16 +122,8 @@ Is spawning close to spawn so can be found randomly or you can find a map to it 
 > built by FreianOfVoid
 
 **Information**  
-Can be found randomly or you can find a map to it in any ruin randomly.
+Can be found randomly in any ruin loot.
 Can also be bought as a map from treasure hunter trader shop inventory. Not guaranteed to be in their trade, so check his inv regularly.
-
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Spawn Distances Mine1: X: 5000 to 6000, Z: 2000 to 3000
-- Spawn Distances Mine2: X: 2000 to 3000, Z: 5000 to 6000  
-- Requires Landform: "veryflat", radius 400  
-- Minimal vegetation and adjusted terrain features.
 
 ---
 
@@ -160,7 +131,9 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
 
 ---
 
-**Images**
+**Youtube Video:**
+
+[![Crossroads](https://img.youtube.com/vi/OVu7-1EgYDU/hqdefault.jpg)](https://www.youtube.com/watch?v=OVu7-1EgYDU)
 
 <table>
   <tr>
@@ -177,21 +150,13 @@ Can also be bought as a map from treasure hunter trader shop inventory. Not guar
 
 **Information**  
 Can be found by talking to a Luxuries trader and giving him a meteoric iron knife in his dialogue for a map to this structure.
-
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Spawn Distances: X: 8000 to 9000, Z: 500 to 1500
-- Requires Landform: "veryflat", radius 550
-- Minimal vegetation and adjusted terrain features.
+Contains a lot of maps to further places.
 
 ---
 
 ## 07 Mansion
 
 ---
-
-**Images**
 
 <table>
   <tr>
@@ -209,20 +174,11 @@ Can be found by talking to a Luxuries trader and giving him a meteoric iron knif
 **Information**  
 Can be found in a chest in the Crossroads story structure near a corpse.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `crossroads`  
-- Spawn Distances: X: 4000 to 5000, Z: 4500 to 5500
-- Requires Landform: "veryflat", radius 200
-- Minimal vegetation and adjusted terrain features.
-
 ---
 
 ## 08 The Panopticon
 
 ---
-
-**Images**
 
 <table>
   <tr>
@@ -236,19 +192,16 @@ Can be found in a chest in the Crossroads story structure near a corpse.
 **Information**  
 Can be found in a vessel in the Crossroads story structure.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `crossroads`  
-- Requires Landform: "veryflat", radius 200
-- Minimal vegetation and adjusted terrain features.
-
 ---
 
 ## 09 Huaca
 
 ---
 
-**Images**
+**Youtube Video:**
+
+[![Huaca](https://img.youtube.com/vi/ToSpTuNPLRk/hqdefault.jpg)](https://www.youtube.com/watch?v=ToSpTuNPLRk)
+
 
 <table>
   <tr>
@@ -262,19 +215,16 @@ Can be found in a vessel in the Crossroads story structure.
 **Information**  
 Can be found in a vessel in the Crossroads story structure.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `crossroads`  
-- Requires Landform: "veryflat", radius 500
-- Minimal vegetation and adjusted terrain features.
-
 ---
 
 ## 10 The Sunrift Experiment
 
 ---
 
-**Images**
+**Youtube Video:**
+
+[![Sunrift](https://img.youtube.com/vi/tW9ryJCYL9U/hqdefault.jpg)](https://www.youtube.com/watch?v=tW9ryJCYL9U)
+
 
 <table>
   <tr>
@@ -289,19 +239,17 @@ Can be found in a vessel in the Crossroads story structure.
 Map can be found by talking to the lux trader and bringing him an Iron Pickaxe.
 Map can also be found in a very rare surface structure.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Requires Landform: "veryflat", radius 300
-- Minimal vegetation and adjusted terrain features.
-
 ---
 
 ## 11 The Calix Project
 
 ---
 
-**Images**
+**Youtube Video:**
+
+[![Calix](https://img.youtube.com/vi/fA4rVg1MDwo/hqdefault.jpg)](https://www.youtube.com/watch?v=fA4rVg1MDwo)
+[![Calix](https://img.youtube.com/vi/yOAG9QVfHjU/hqdefault.jpg)](https://www.youtube.com/watch?v=yOAG9QVfHjU)
+[![Calix](https://img.youtube.com/vi/WGtpx76erKE/hqdefault.jpg)](https://www.youtube.com/watch?v=WGtpx76erKE)
 
 <table>
   <tr>
@@ -315,12 +263,6 @@ Map can also be found in a very rare surface structure.
 **Information**  
 The map can be found by talking to an agricultural trader and bringing him a gold scythe.
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Requires Landform: "veryflat", radius 300
-- Minimal vegetation and adjusted terrain features.
-
 ---
 
 ## 12 Shopping Centre
@@ -329,7 +271,7 @@ The map can be found by talking to an agricultural trader and bringing him a gol
 
 **Videos**
 
-[![ShoppingCentre1](https://markdown-videos-api.jorgenkh.no/youtube/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)](https://youtu.be/QTTyavqtpUc?si=Jx6YMvesZnmemrTe)
+[![ShoppingCentre](https://img.youtube.com/vi/QTTyavqtpUc/hqdefault.jpg)](https://www.youtube.com/watch?v=QTTyavqtpUc)
 
 **Images**
 
@@ -342,8 +284,7 @@ The map can be found by talking to an agricultural trader and bringing him a gol
 
 > built by Virrno
 
-**Spawning Information:**  
-- Placement: SurfaceRuin  
-- Depends on Structure: `spawn`  
-- Requires Landform: "veryflat", radius 200
-- Minimal vegetation and adjusted terrain features.
+**Information**  
+The map can be found in the crossroads. (This structures was recently moved from megastructures category to story structures category.)
+
+---
