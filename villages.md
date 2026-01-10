@@ -1,3 +1,8 @@
+## Note
+
+If you want to spawn village structures manually, this is not possible with the known structure commands and requires WorldEdit. I made a small tutorial here:
+https://youtu.be/By0bB_-5eaI?si=OW7trIy-2uITvJR7
+
 ## VSVillage
 
 ---
