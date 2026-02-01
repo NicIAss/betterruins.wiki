@@ -1,61 +1,178 @@
-## Large Surface Ruins
+> **Version notice**  
+> This page reflects the BetterRuins mod as of `v0.5.0`
+> Parts of it have been updated to `v0.5.6`
 
----
+## Summary
 
-**Information**
+This pages contains information regarding multiple types for large to medium ruins which are 2 separate categories of spawning in betterruins.
 
-[Add relevant information about large surface ruins here]
+## Technical Information
 
-**Spawning Information:**
+Large Ruins start spawning at least 2500 blocks from spawn and have a distance of at least 2800 blocks between each other.
 
-[Add spawning information about large surface ruins here]
+Information about spawn behavior of largeruins can be found [here](https://github.com/NicIAss/betterruins/blob/main/assets/betterruins/patches/modconfig/largeruins.json).
 
-**Images**
+Schematic files for largeruins can be found [here](https://github.com/NicIAss/betterruins/tree/main/assets/game/worldgen/schematics/overground/main/largeruins).
+
+Medium Ruins start spawning at least 500 blocks from spawn and have no set min distance between each other.
+
+Information about spawn behavior of mediumruins can be found [here](https://github.com/NicIAss/betterruins/blob/main/assets/betterruins/patches/modconfig/surface.json).
+
+Schematic files for mediumruins can be found [here](https://github.com/NicIAss/betterruins/tree/main/assets/game/worldgen/schematics/overground/main/mediumruins)
+
+## Manually Spawning
+
+Video Tutorial can be found here:
+https://www.youtube.com/watch?v=T5ijHVoIUbA
+
+With the usage of the vanilla command `/wgen structures list` you will get a list of all the structure groups that are available for manually spawning.
+
+As an example we will use waystones and monoliths.
+
+For both waystones and monoliths this is what you are looking for.
+
+```
+144: Name: virrno-monolith - Code: game:virrno-monolith - Group: virrno-monolith
+     YOff: -4 - MinGroupDist: 40000
+145: Name: quentin-waystones - Code: game:quentin-waystones - Group: specialwaystones
+     YOff: 0 - MinGroupDist: 5000
+146: Name: quentin-waystones - Code: game:quentin-waystones - Group: specialwaystones
+     YOff: -3 - MinGroupDist: 5000
+147: Name: quentin-waystones - Code: game:quentin-waystones - Group: specialwaystones
+     YOff: -1 - MinGroupDist: 5000
+148: Name: quentin-waystones - Code: game:quentin-waystones - Group: specialwaystones
+     YOff: -8 - MinGroupDist: 5000
+149: Name: quentin-waystones - Code: game:quentin-waystones - Group: specialwaystones
+     YOff: -2 - MinGroupDist: 5000
+150: Name: bellcross-waystones - Code: game:bellcross-waystones - Group: specialwaystones
+     YOff: -3 - MinGroupDist: 5000
+151: Name: bellcross-waystones - Code: game:bellcross-waystones - Group: specialwaystones
+     YOff: -1 - MinGroupDist: 5000
+152: Name: ogdred-waystones - Code: game:ogdred-waystones - Group: specialwaystones
+     YOff: -1 - MinGroupDist: 5000
+153: Name: niclass-waystones - Code: game:niclass-waystones - Group: specialwaystones
+     YOff: -2 - MinGroupDist: 5000
+```
+> **Note:** _The numbers here starting with 144 will be individually for every world depending on what other structure mods exist and what version of the mod or vanilla you use. So you will have to print out your structures list to make this work and can not just use it from this wiki page._
+
+These are all the relevant groups for these structures but now they have individual structures behind them so with for example: `/wgen structures list 144` you will get this output:
+
+
+```
+0: File: monolithfull.json
+1: File: monolithmiddleerosion.json
+2: File: monolithsmallerosion.json
+3: File: monolithveryerosion.json
+```
+
+Which then allows you to define your structure and spawn it with the following command: `/wgen structures spawn 144 0`
+> **Note:** _Depending on the structure this can spawn above ground level where you then have to `/wgen regen 1` _(Warning this regenerates with a chunk radius of 1 around your player)_ adjust your selected block to change the structures height._
+
+Video Tutorial can be found here:
+https://www.youtube.com/watch?v=T5ijHVoIUbA
+
+
+
+
+### Large Ruins
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/105f229f-092c-4059-ad2a-2a0ff902432d" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/3a294157-00e7-4c6f-974d-ef52ee2fc908" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0101-femursnapper-o7.jpg?raw=true" width="100%"><br>
+brsurfaceruins-0101-femursnapper-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0102-femursnapper-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0102-femursnapper-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/ed044975-95d7-41d9-9632-4b845545924d" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/48009310-58b2-4a3a-af17-8e24c4b5f7d7" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0103-femursnapper-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0103-femursnapper-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0104-freianofvoid-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0104-freianofvoid-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/c4e63d49-3255-4cd9-8d37-d77ed3bf93c8" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/db160568-1a36-4474-9424-4f90f2b3e146" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0105-dampus-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0105-dampus-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0106-niclass-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0106-niclass-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/bde3e8b0-ba50-4b87-aaad-c6a125b9c27e" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/a37be9a6-4fce-476e-a151-6c5a6020a6b8" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0107-niclass-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0107-niclass-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0108-dampus-largeruin-o8.jpg?raw=true" width="100%"><br>brsurfaceruins-0108-dampus-largeruin-o8</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/e811622a-2190-4724-9d7a-017a1c3209a7" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/0deedcd7-5413-4f89-8726-5d57a2b968d0" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0201-ifoz-o11.jpg?raw=true" width="100%"><br>brsurfaceruins-0201-ifoz-o11</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0202-ifoz-o11.jpg?raw=true" width="100%"><br>brsurfaceruins-0202-ifoz-o11</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/39088ba3-c05e-4478-8d6a-3b28ae91760d" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/0839f8b2-af2f-4fa5-a7f6-888e582bc8d8" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0203-ifoz-o11.jpg?raw=true" width="100%"><br>brsurfaceruins-0203-ifoz-o11</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0204-niclass-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0204-niclass-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/0d743c5b-9e81-4ce1-aade-52f89082c9f6" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/a0630ca6-40d6-4d1d-ba86-5d856b884255" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0205-niclass-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0205-niclass-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0206-samgrey-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0206-samgrey-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/3ab72b4c-b0ce-489b-b9dd-173ad5daba52" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/146fbd12-5b66-48d9-80eb-cfb493d6d48d" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0207-samgrey-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0207-samgrey-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0208-samgrey-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0208-samgrey-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/4e49ad55-8422-4bdc-b6ac-fa21928dfc0c" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/c39bf708-7655-4c06-b19b-e4cebe356b09" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0401-samgrey-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0401-samgrey-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0402-vil-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0402-vil-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/8667e523-a6d6-41e5-8acf-ec9bb8dc9ff2" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/81edc6de-c14f-4d75-bdc5-7d7986404e3d" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0403-vil-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0403-vil-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0404-vil-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0404-vil-o7</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/ff02bcb3-c49e-4cfa-b810-eac7c5ff6ccd" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/de770a47-3cfa-4c9c-b0f4-dace69228946" width="100%"></td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0405-vil-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0405-vil-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0406-vil-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0406-vil-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0407-virrno-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0407-virrno-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0408-virrno-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0408-virrno-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0501-freianofvoid-o10.jpg?raw=true" width="100%"><br>brsurfaceruins-0501-freianofvoid-o10</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0601-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0601-sirayne-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0602-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0602-sirayne-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0603-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0603-sirayne-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0604-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0604-sirayne-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0605-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0605-sirayne-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0606-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0606-sirayne-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0607-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0607-sirayne-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0608-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0608-sirayne-o7</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0609-sirayne-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0609-sirayne-o7</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0610-sirayne-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-0610-sirayne-o6</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0611-sirayne-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-0611-sirayne-o6</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0612-sirayne-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-0612-sirayne-o6</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0613-sirayne-o11.jpg?raw=true" width="100%"><br>brsurfaceruins-0613-sirayne-o11</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0614-sirayne-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-0614-sirayne-o6</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0615-sirayne-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-0615-sirayne-o6</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0617-sirayne-o4.jpg?raw=true" width="100%"><br>brsurfaceruins-0617-sirayne-o4</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0701-femursnapper-largeruin-o4.jpg?raw=true" width="100%"><br>brsurfaceruins-0701-femursnapper-largeruin-o4</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0702-femursnapper-largeruin-o4.jpg?raw=true" width="100%"><br>brsurfaceruins-0702-femursnapper-largeruin-o4</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0801-par-largeruin-o5.jpg?raw=true" width="100%"><br>brsurfaceruins-0801-par-largeruin-o5</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0802-par-largeruin-o5.jpg?raw=true" width="100%"><br>brsurfaceruins-0802-par-largeruin-o5</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0901-rowlyart-largeruin-o4.jpg?raw=true" width="100%"><br>brsurfaceruins-0901-rowlyart-largeruin-o4</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-1001-ace-roadsideinn-largeruin-o6.jpg?raw=true" width="100%"><br>brsurfaceruins-1001-ace-roadsideinn-largeruin-o6</td>
+    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-largeruins-o7-ogdred-bigcastleruin1.jpg?raw=true" width="100%"><br>brsurfaceruins-largeruins-o7-ogdred-bigcastleruin1</td>
   </tr>
 </table>
 
