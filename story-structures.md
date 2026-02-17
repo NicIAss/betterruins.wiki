@@ -237,6 +237,7 @@ Can be found in a vessel in the Crossroads story structure.
 
 **Information**  
 https://sirayne.carrd.co/#sunrift-experiment-structure
+
 Map can be found by talking to the lux trader and bringing him an Iron Pickaxe.
 Map can also be found in a very rare surface structure.
 
