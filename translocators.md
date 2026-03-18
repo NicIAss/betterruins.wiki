@@ -80,10 +80,6 @@ translocator-niclass-o1-0101</td>
     <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/surface_translocator/translocator-niclass-o2-0201.jpg?raw=true" width="100%"><br>translocator-niclass-o2-0201</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0105-dampus-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0105-dampus-o7</td>
-    <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/largeruins/brsurfaceruins-0106-niclass-o7.jpg?raw=true" width="100%"><br>brsurfaceruins-0106-niclass-o7</td>
-  </tr>
-  <tr>
     <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/surface_translocator/translocator-niclass-o2-0202.jpg?raw=true" width="100%"><br>translocator-niclass-o2-0202</td>
     <td><img src="https://github.com/NicIAss/niclass-images/blob/main/betterruins/surface_translocator/translocator-niclass-o2-0203.jpg?raw=true" width="100%"><br>translocator-niclass-o2-0203</td>
   </tr>
