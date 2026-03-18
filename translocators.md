@@ -11,7 +11,7 @@ Large Ruins start spawning at least 1500 blocks from spawn and have a distance o
 
 Information about spawn behavior of surface translocators can be found [here](https://github.com/NicIAss/betterruins/blob/2bd925c59561ede0438581bda35de7cc1c687c77/assets/betterruins/worldgen/structures.json#L1190).
 
-Schematic files for largeruins can be found [here](https://github.com/NicIAss/betterruins/tree/v0.6.0-rc.1/assets/betterruins/worldgen/schematics/overground/main/translocators).
+Schematic files for surface translocators can be found [here](https://github.com/NicIAss/betterruins/tree/v0.6.0-rc.1/assets/betterruins/worldgen/schematics/overground/main/translocators).
 
 ## Manually Spawning
 
